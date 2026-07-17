@@ -1,0 +1,4734 @@
+{
+  "catalogVersion": "1.0.0",
+  "lastUpdated": "2026-07-17",
+  "entryCount": 81,
+  "entries": [
+    {
+      "id": "010eaaf1-5cab-4586-9184-1e4cb770842d",
+      "name": "Engine Oil Filter — EA888 Gen 3 & Gen 4 All MQB Models",
+      "description": "Top-mount cartridge oil filter for all Gen 3 and Gen 4 EA888 TSI engines across all MQB-platform MK7 through MK8.5 models — GTI, Golf R, SportWagen, Alltrack, and GLI. All use the same filter. Replace at every oil change.",
+      "category": "Filters & Fluids",
+      "subcategory": "Oil Filters",
+      "partNumbers": [
+        {
+          "id": "a6e8fd50-df71-46fa-9602-f645bb7f9f22",
+          "number": "06L115562B",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "4a742d00-9f67-40bc-9f56-117bdef5f883",
+          "number": "06K115562",
+          "manufacturer": "OEM — older revision, superseded by 06L115562B",
+          "supersedes": [],
+          "supersededBy": "06L115562B",
+          "notes": "Valid older part number for Gen3 EA888. Now superseded by 06L115562B per parts.vw.com. Physically identical filter — dealers will supply 06L115562B as current.",
+          "verified": true,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "0bb9a361-cc73-45e4-9554-dfc6ae9010ab",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "e2414de2-0210-4362-b349-e9039437c1ea",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "6d678b75-41e4-42dd-8b7a-fc64949b1fcd",
+          "platformName": "MK7",
+          "modelName": "SportWagen",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "960bfee1-869a-4ae3-9009-5e4c0d56bc33",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b7032ab6-993b-4652-bd39-95b72f414d93",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": 2019,
+          "yearEnd": 2021,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "db8f2834-19fd-40f4-8c5a-94ecfa7db4b6",
+          "platformName": "MK7.5",
+          "modelName": "SportWagen",
+          "yearStart": 2018,
+          "yearEnd": 2019,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "d4f7a17d-5691-485e-a3db-76ba0b83fc67",
+          "platformName": "MK7.5",
+          "modelName": "Alltrack",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "7f348882-2da2-46fc-8418-3dd19eca8e16",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": 2019,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "f23ba71f-a427-468f-a7a5-fb7377909d69",
+          "platformName": "MK8",
+          "modelName": "GTI",
+          "yearStart": 2022,
+          "yearEnd": 2024,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "d0cb03d9-38ec-4107-8211-574067d09bf8",
+          "platformName": "MK8",
+          "modelName": "Golf R",
+          "yearStart": 2022,
+          "yearEnd": 2024,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "5ac03f1e-dfd4-4699-b5c8-4ccfcf2b4bb9",
+          "platformName": "MK8.5",
+          "modelName": "GTI",
+          "yearStart": 2025,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b3b0527b-606d-4948-a6ab-3dad5e2a10dd",
+          "platformName": "MK8.5",
+          "modelName": "Golf R",
+          "yearStart": 2025,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "oil filter",
+        "engine filter",
+        "MQB oil filter",
+        "EA888 filter",
+        "06K115562",
+        "06L115562",
+        "MK7 filter",
+        "GTI filter",
+        "Golf R filter",
+        "oil change"
+      ],
+      "notes": "CURRENT part number confirmed parts.vw.com for 2024 GTI (MK8.5). Supersedes 06K115562 which was the older number. The two are physically identical but 06L115562B is what dealers now supply. Mann cross: HU6002Z."
+    },
+    {
+      "id": "9baf2849-80ce-40ab-90bf-17a5e3b0ce83",
+      "name": "Engine Oil Filter — MK4 1.8T (AWD/AWW/AWP)",
+      "description": "Cartridge-style oil filter for all MK4 Golf GTI 1.8T variants. Replace at every oil change. This is a different filter family from MK7+ — do not cross-order.",
+      "category": "Filters & Fluids",
+      "subcategory": "Oil Filters",
+      "partNumbers": [
+        {
+          "id": "83f06051-a1cb-43d6-9d55-8d47eae07a86",
+          "number": "06A115561B",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "7e86ff98-cb75-4373-844e-59e5fdd9e115",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD/AWW/AWP 1.8T",
+          "notes": ""
+        },
+        {
+          "id": "338a2581-4faa-4d91-bb70-9f2b17eecfad",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP 1.8T",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "oil filter",
+        "MK4 oil filter",
+        "1.8T oil filter",
+        "06A115561"
+      ],
+      "notes": "Confirmed for all MK4 1.8T engine codes: AWD, AWW, AWP. Mann cross: W719/5. Used across MK4 Golf, GTI, Jetta 1.8T."
+    },
+    {
+      "id": "f9922f7d-0c69-4b9a-967f-c0a7576b839d",
+      "name": "Engine Oil Filter — MK5 GTI (BPY FSI, 2006-2008)",
+      "description": "Cartridge oil filter for the MK5 GTI with BPY 2.0T FSI engine. FSI-specific filter — NOT interchangeable with the TSI filter used in late MK5 (2009+) or MK6. The engine cover is stamped FSI (not TFSI) to confirm.",
+      "category": "Filters & Fluids",
+      "subcategory": "Oil Filters",
+      "partNumbers": [
+        {
+          "id": "debdcc03-704a-4759-af11-cae6bd52475c",
+          "number": "06D115562",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "f32c20d6-d2fa-4268-af8d-1db22756ea75",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": 2006,
+          "yearEnd": 2008,
+          "position": "",
+          "variant": "BPY FSI only",
+          "notes": ""
+        },
+        {
+          "id": "9cb4be08-44fd-44f5-a709-08e35d068d2a",
+          "platformName": "MK5",
+          "modelName": "GLI",
+          "yearStart": 2006,
+          "yearEnd": 2008,
+          "position": "",
+          "variant": "BPY FSI only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "oil filter",
+        "MK5 oil filter",
+        "BPY oil filter",
+        "FSI oil filter",
+        "06D115562"
+      ],
+      "notes": "BPY FSI specific — no revision suffix. ECS and FCP Euro both list 06D115562 (no B) as the correct OEM number. For FSI engines only — do not use in TSI engines."
+    },
+    {
+      "id": "7f77ee1d-f60e-4e5b-821e-4e659dabca5b",
+      "name": "Engine Oil Filter — MK6 GTI (EA888 Gen 1/2 TSI)",
+      "description": "Oil filter for MK6 GTI with CCZA/CCZB TSI engine. EA888 Gen 1/2 uses a different filter than the FSI (06D) and the Gen 3 (06K). Verify by VIN before ordering — the MK6 TSI filter family is distinct from both earlier and later generations.",
+      "category": "Filters & Fluids",
+      "subcategory": "Oil Filters",
+      "partNumbers": [
+        {
+          "id": "c63c7c60-1e5b-4cb5-8e94-8be5f14bf6fb",
+          "number": "06H115562B",
+          "manufacturer": "OEM — verify by VIN",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Likely correct for CCZA/CCZB TSI based on EA888 Gen 1/2 filter family. Confirm at parts.vw.com or ECS Tuning by entering VIN — the MK6 TSI uses a different filter from the FSI and from Gen 3 engines.",
+          "verified": false,
+          "verifiedSource": "Verify at parts.vw.com by VIN — flagged for confirmation"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "5895153a-9c66-4660-ac50-15ae9d7225c1",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": 2010,
+          "yearEnd": 2014,
+          "position": "",
+          "variant": "CCZA/CCZB TSI — verify by VIN",
+          "notes": ""
+        },
+        {
+          "id": "b15e98ee-fe6c-48cb-bddc-bc5b4b006119",
+          "platformName": "MK6",
+          "modelName": "Golf R",
+          "yearStart": 2012,
+          "yearEnd": 2013,
+          "position": "",
+          "variant": "Verify by VIN",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "oil filter",
+        "MK6 oil filter",
+        "EA888 Gen1 filter",
+        "CCZA filter",
+        "TSI filter",
+        "06H115562"
+      ],
+      "notes": "Likely correct for CCZA/CCZB TSI based on EA888 Gen 1/2 filter family. Confirm at parts.vw.com or ECS Tuning by entering VIN — the MK6 TSI uses a different filter from the FSI and from Gen 3 engines."
+    },
+    {
+      "id": "7689b863-d972-45ce-a8f1-a57150524736",
+      "name": "Spark Plug — MK4 1.8T (AWD/AWW/AWP)",
+      "description": "NGK PFR6Q double platinum spark plug for all MK4 Golf GTI 1.8T variants. Stock gap 0.028\"/0.7mm. Replace every 40k miles.",
+      "category": "Engine",
+      "subcategory": "Spark Plugs",
+      "partNumbers": [
+        {
+          "id": "fa3ce03f-a276-44ad-a0ae-930cdaf81019",
+          "number": "101000063AA",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "VW OEM number — NGK PFR6Q is the OEM supplier equivalent. Gap: 0.028\"/0.7mm.",
+          "verified": true,
+          "verifiedSource": "UroTuning, ECS Tuning, VWVortex FAQ"
+        },
+        {
+          "id": "698b41da-389b-49cc-926e-6efda879c064",
+          "number": "PFR6Q",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "21385e97-05cc-4fcb-b561-db520b74e3ae",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD/AWW/AWP 1.8T",
+          "notes": ""
+        },
+        {
+          "id": "9384b152-02ed-4f93-ba35-3015c86f7c2b",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP 1.8T",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "spark plug",
+        "NGK",
+        "PFR6Q",
+        "ignition",
+        "MK4 plug",
+        "1.8T plug"
+      ],
+      "notes": "VW OEM number — NGK PFR6Q is the OEM supplier equivalent. Gap: 0.028\"/0.7mm."
+    },
+    {
+      "id": "6ff16181-642f-49e8-bc80-5377781861b1",
+      "name": "Spark Plug — MK5 GTI (BPY FSI) and MK6 GTI (TSI)",
+      "description": "Genuine VW spark plug for MK5 GTI BPY FSI and MK6 GTI EA888 Gen 1/2 TSI. Gap: 0.028\"/0.7mm. Replace every 40k miles.",
+      "category": "Engine",
+      "subcategory": "Spark Plugs",
+      "partNumbers": [
+        {
+          "id": "84345785-b17b-49db-8238-b9abeca260bb",
+          "number": "06H905601A",
+          "manufacturer": "Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "47fc11ac-41ed-47a2-9e21-cfe132e2619f",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": 2006,
+          "yearEnd": 2009,
+          "position": "",
+          "variant": "BPY FSI",
+          "notes": ""
+        },
+        {
+          "id": "6f6b98e6-7305-4246-8ab8-849c3205f755",
+          "platformName": "MK5",
+          "modelName": "GLI",
+          "yearStart": 2006,
+          "yearEnd": 2009,
+          "position": "",
+          "variant": "BPY FSI",
+          "notes": ""
+        },
+        {
+          "id": "8dd23266-1ba9-4f53-b98f-1b79e5ded353",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": 2010,
+          "yearEnd": 2014,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "15806276-bebf-4305-8a57-b84a87a09889",
+          "platformName": "MK6",
+          "modelName": "GLI",
+          "yearStart": 2012,
+          "yearEnd": 2018,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "spark plug",
+        "ignition",
+        "MK5 plug",
+        "MK6 plug",
+        "FSI plug",
+        "TSI plug",
+        "06H905601"
+      ],
+      "notes": "OEM spark plug for MK5 GTI (BPY FSI) and MK6 GTI (CCZA/CCZB TSI). Confirmed fitment for both. Gap: 0.028\"/0.7mm."
+    },
+    {
+      "id": "b029f301-5ba3-46a5-b71d-5c6126651217",
+      "name": "Spark Plug — MK7/MK7.5 GTI and Golf R (EA888 Gen 3)",
+      "description": "OEM iridium spark plug for all MK7/MK7.5 EA888 Gen 3 engines. NGK 94726 Laser Iridium is the OEM supplier equivalent. Gap: 0.028\"/0.7mm. Replace every 40k miles.",
+      "category": "Engine",
+      "subcategory": "Spark Plugs",
+      "partNumbers": [
+        {
+          "id": "e50a4380-906f-404d-9d76-919796ef1870",
+          "number": "06K905601K",
+          "manufacturer": "Genuine VW/Audi",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "OEM iridium plug for all EA888 Gen 3 MK7/MK7.5 GTI and Golf R. Confirmed fitment.",
+          "verified": true,
+          "verifiedSource": "FCP Euro"
+        },
+        {
+          "id": "7ef3ce4f-4303-4b0c-a937-9892892f9251",
+          "number": "94726",
+          "manufacturer": "NGK Laser Iridium",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "OEM supplier equivalent — same plug as 06K905601K at lower cost. Sold individually.",
+          "verified": true,
+          "verifiedSource": "FCP Euro"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "ee28231a-02ba-4258-b86d-1ff9acba6e05",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "bc1e273b-d5e8-4a2e-a42f-4baa08e87f69",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "48d133af-c11a-41f8-8bdb-f85dc7eb9834",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "8b9a34d3-bb4b-400d-96bb-4483d349424a",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": 2019,
+          "yearEnd": 2021,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c9ec9d6e-9979-4f31-8022-a2284214a2ac",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": 2019,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "spark plug",
+        "ignition",
+        "MK7 plug",
+        "EA888 plug",
+        "iridium plug",
+        "06K905601",
+        "94726"
+      ],
+      "notes": "OEM iridium plug for all EA888 Gen 3 MK7/MK7.5 GTI and Golf R. Confirmed fitment."
+    },
+    {
+      "id": "8beab356-e91a-4585-8096-45e3f7503000",
+      "name": "N75 Boost Control Solenoid — MK4 1.8T AWW and AWP",
+      "description": "N75 boost control solenoid for MK4 GTI 1.8T with AWW (150hp) and AWP (180hp) engine codes. AWW and AWP share the same N75. Always use OEM Pierburg — Febi units fail within 20-30k miles. Note: AWD uses a different revision (see separate entry).",
+      "category": "Engine",
+      "subcategory": "Boost Control",
+      "partNumbers": [
+        {
+          "id": "594e8735-1471-4e41-be49-6b55e2865436",
+          "number": "06A906283E",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "32d60cf1-acbd-4b2b-a5bc-6968759ed743",
+          "number": "058906283F",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "f3d6cb12-afa1-4e8b-a9b8-b1f9359ddbca",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": 2001,
+          "yearEnd": 2005,
+          "position": "",
+          "variant": "AWW 150hp or AWP 180hp only — not AWD",
+          "notes": ""
+        },
+        {
+          "id": "65ea73a3-896c-49ea-8c9f-70bf8e4c9d40",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": 2004,
+          "yearEnd": 2005,
+          "position": "",
+          "variant": "AWP 1.8T",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "N75",
+        "boost solenoid",
+        "wastegate solenoid",
+        "boost control",
+        "06A906283",
+        "058906283",
+        "underboost"
+      ],
+      "notes": "Current OEM number for AWW and AWP — supersedes the older 058906283F. Community verified for AWW. AWP confirmed same solenoid as AWW. Do NOT use Febi — OEM Pierburg only."
+    },
+    {
+      "id": "5db7d412-f5c8-406d-80f7-6eef0fc9f939",
+      "name": "N75 Boost Control Solenoid — MK4 1.8T AWD",
+      "description": "N75 boost control solenoid for MK4 GTI 1.8T with AWD engine code (150hp, 2000 model year). Different from AWW/AWP — AWD uses a distinct revision. Always use OEM Pierburg.",
+      "category": "Engine",
+      "subcategory": "Boost Control",
+      "partNumbers": [
+        {
+          "id": "bf2dabfa-54e6-4e08-806c-633d996cad94",
+          "number": "058906283C",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "7b5e3a43-87b1-45af-8c2b-4909d9e47e80",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": 2000,
+          "yearEnd": 2001,
+          "position": "",
+          "variant": "AWD 150hp only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "N75",
+        "boost solenoid",
+        "wastegate solenoid",
+        "AWD solenoid",
+        "058906283C",
+        "boost control"
+      ],
+      "notes": "AWD-specific N75 per VWVortex/Ross-Tech FAQ. AWD does NOT share the AWW/AWP solenoid. Current supersession number — verify at parts.vw.com by VIN if uncertain."
+    },
+    {
+      "id": "2b35eb6a-ef6f-423b-ac0f-ef3d5d480690",
+      "name": "MAF Sensor — MK4 1.8T (AWD/AWW vs AWP)",
+      "description": "Mass airflow sensor for MK4 1.8T. AWD and AWW use the same MAF. AWP uses a different MAF. Critical to order the correct one by engine code — they are NOT interchangeable.",
+      "category": "Engine",
+      "subcategory": "Sensors",
+      "partNumbers": [
+        {
+          "id": "37638fa0-4090-4d93-8d89-3554e09e3d4f",
+          "number": "06A906461D",
+          "manufacturer": "Bosch OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "AWD and AWW MAF sensor. Not for AWP.",
+          "verified": true,
+          "verifiedSource": ""
+        },
+        {
+          "id": "c0aa1f06-a1f3-48da-aa6d-4599a7371dd4",
+          "number": "06A906461L",
+          "manufacturer": "Bosch OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "AWP MAF sensor. Not for AWD or AWW.",
+          "verified": true,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "a4e88aac-ea78-46d9-8728-a6030a9563ed",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD or AWW: use 06A906461D / AWP: use 06A906461L",
+          "notes": ""
+        },
+        {
+          "id": "78045fa2-6365-49a9-a466-914db459ebf9",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP: use 06A906461L",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "MAF sensor",
+        "mass airflow",
+        "airflow sensor",
+        "06A906461",
+        "MAF",
+        "air mass meter"
+      ],
+      "notes": "AWD and AWW MAF sensor. Not for AWP."
+    },
+    {
+      "id": "606d8c95-98cc-46df-9d8d-526a012e1e38",
+      "name": "Ignition Coil Pack — MK4 1.8T (AWP and AWW specific)",
+      "description": "Ignition coil pack for MK4 GTI 1.8T. AWP and AWW use different coil pack part numbers — order by engine code. Replace all four when one fails. OEM Bosch or Beru only.",
+      "category": "Engine",
+      "subcategory": "Ignition",
+      "partNumbers": [
+        {
+          "id": "11ae220b-83ef-4d92-8fb1-968ef83aee6f",
+          "number": "06B905115H",
+          "manufacturer": "OEM Bosch/Beru",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "AWP engine code — 180hp cars. Not for AWW.",
+          "verified": true,
+          "verifiedSource": ""
+        },
+        {
+          "id": "1003d829-86b6-4508-8b8e-6b2ed68db979",
+          "number": "06B905115G",
+          "manufacturer": "OEM Bosch/Beru",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "AWW engine code — 150hp cars. Not for AWP.",
+          "verified": true,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d72d14cb-7933-40ef-9156-5c33f48ed6a6",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP: 06B905115H / AWW: 06B905115G",
+          "notes": ""
+        },
+        {
+          "id": "884f99e1-60f7-4af9-9b77-cfdc5b346932",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP: 06B905115H",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "coil pack",
+        "ignition coil",
+        "06B905115",
+        "MK4 coil",
+        "coil",
+        "misfire"
+      ],
+      "notes": "AWP engine code — 180hp cars. Not for AWW."
+    },
+    {
+      "id": "0840c0ce-72d6-42ac-a9f8-b34b02eabf98",
+      "name": "Ignition Coil Pack — MK5/MK6 GTI (EA113/EA888 Gen 1/2)",
+      "description": "Individual ignition coil for MK5 GTI and MK6 GTI. Cylinder-specific misfires follow the coil when swapped. Replace all four when one fails. OEM Bosch or Beru.",
+      "category": "Engine",
+      "subcategory": "Ignition",
+      "partNumbers": [
+        {
+          "id": "17770906-60a9-45f9-b549-abab4fcc8642",
+          "number": "06H905115B",
+          "manufacturer": "OEM Bosch/Beru",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "MK5 GTI BPY FSI and MK6 GTI EA888 Gen 1/2 TSI. Sold individually — replace as a set of 4.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, community reference"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "b19e4ad0-d158-4b20-a35e-34bae674abdb",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "BPY FSI and EA888 Gen 1",
+          "notes": ""
+        },
+        {
+          "id": "249c17f2-94a5-40b6-83e3-23efae71ccba",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "EA888 Gen 1/2 TSI",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "coil pack",
+        "ignition coil",
+        "06H905115",
+        "MK5 coil",
+        "MK6 coil",
+        "misfire"
+      ],
+      "notes": "MK5 GTI BPY FSI and MK6 GTI EA888 Gen 1/2 TSI. Sold individually — replace as a set of 4."
+    },
+    {
+      "id": "94f50648-e327-436d-829c-cb6ad4eeb213",
+      "name": "Engine Air Filter — MK4 1.8T (All codes)",
+      "description": "Panel engine air filter for all MK4 Golf GTI 1.8T variants. Located in the airbox, driver's side.",
+      "category": "Filters & Fluids",
+      "subcategory": "Air Filters",
+      "partNumbers": [
+        {
+          "id": "d66625a2-dd7b-4ce0-9c30-833be1145299",
+          "number": "1J0129620A",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "65e9c635-c786-4f28-a6cf-c4698a1db1fe",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "All 1.8T engine codes",
+          "notes": ""
+        },
+        {
+          "id": "03c7d460-0e20-441c-b5cf-d6f1bfb53493",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP 1.8T",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "air filter",
+        "engine air filter",
+        "MK4 air filter",
+        "1.8T air filter",
+        "1J0129620",
+        "airbox filter"
+      ],
+      "notes": "Confirmed for all MK4 1.8T engine codes (AWD, AWW, AWP). Fram CA8602 is the aftermarket equivalent per VWVortex FAQ."
+    },
+    {
+      "id": "8e4d1383-a070-4d98-80b9-15acc1554058",
+      "name": "Engine Air Filter — MK7/MK7.5/MK8 GTI, Golf R, SportWagen, GLI (MQB)",
+      "description": "Panel engine air filter for all MQB-platform EA888 1.8T and 2.0T. Located in the airbox, driver's side.",
+      "category": "Filters & Fluids",
+      "subcategory": "Air Filters",
+      "partNumbers": [
+        {
+          "id": "2bfd44d6-c749-43e6-bd3b-a9c20c1057ec",
+          "number": "5Q0129620B",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "c9a650a1-ab2b-4cfc-b937-d9498e866e8a",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "5e679d8b-2a71-4a16-a517-45c4e8921a3a",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "7ea26c61-d4fb-40e0-84b2-1315e0c5fe0c",
+          "platformName": "MK8",
+          "modelName": "",
+          "yearStart": 2022,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "89eec39c-035c-43b2-b728-1b2c7b17b4d0",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": 2019,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "air filter",
+        "engine air filter",
+        "MQB air filter",
+        "MK7 air filter",
+        "5Q0129620"
+      ],
+      "notes": "Confirmed MQB platform fitment across GTI, Golf R, SportWagen, Alltrack, GLI."
+    },
+    {
+      "id": "2635e62e-2260-4f92-b7a1-4ac3451c19d4",
+      "name": "Engine Air Filter — MK5 GTI (BPY FSI)",
+      "description": "Panel air filter for MK5 GTI with BPY 2.0T FSI engine. Also fits MK5 Jetta GLI with BPY. Not compatible with TSI engines.",
+      "category": "Filters & Fluids",
+      "subcategory": "Air Filters",
+      "partNumbers": [
+        {
+          "id": "9612ec10-5a79-4055-a7e6-7c7dbc99abeb",
+          "number": "06F133843A",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "451ad8af-3183-44fd-874e-7d2f3f74292a",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": 2006,
+          "yearEnd": 2009,
+          "position": "",
+          "variant": "BPY FSI",
+          "notes": ""
+        },
+        {
+          "id": "50ef37c1-e290-4c7f-aba2-0edf12b0c112",
+          "platformName": "MK5",
+          "modelName": "GLI",
+          "yearStart": 2006,
+          "yearEnd": 2009,
+          "position": "",
+          "variant": "BPY FSI",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "air filter",
+        "MK5 air filter",
+        "FSI air filter",
+        "BPY air filter",
+        "06F133843"
+      ],
+      "notes": "BPY FSI specific. Verify engine code before ordering."
+    },
+    {
+      "id": "37550293-a24e-46ef-9da1-c55c0e61e187",
+      "name": "Engine Air Filter — MK6 GTI (TSI)",
+      "description": "Panel air filter for MK6 GTI with EA888 Gen 1/2 TSI engine. Also fits broader MK5/MK6 Golf family.",
+      "category": "Filters & Fluids",
+      "subcategory": "Air Filters",
+      "partNumbers": [
+        {
+          "id": "79c6c846-5be9-4efd-967e-828375090f12",
+          "number": "1K0129620G",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "c60fd09d-26a7-4de8-b82d-3a7b771a33a5",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": 2010,
+          "yearEnd": 2014,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "462992f1-65cf-4094-9375-487f61200626",
+          "platformName": "MK6",
+          "modelName": "GLI",
+          "yearStart": 2012,
+          "yearEnd": 2018,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "air filter",
+        "MK6 air filter",
+        "TSI air filter",
+        "1K0129620",
+        "CCZA air filter"
+      ],
+      "notes": "MK6 GTI and related MK5/MK6 Golf/Jetta. Verify by VIN."
+    },
+    {
+      "id": "53d281f3-795f-41eb-b172-af339ac8268a",
+      "name": "Cabin Air Filter — MK7/MK7.5/MK8/MK8.5 (MQB Platform)",
+      "description": "Cabin/pollen filter for all MQB-platform cars. Behind the glovebox. Replace annually or every 15k miles.",
+      "category": "Filters & Fluids",
+      "subcategory": "Cabin Filters",
+      "partNumbers": [
+        {
+          "id": "630f611f-975f-4bce-81ee-a0934666d045",
+          "number": "5Q0819669",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "a046ebef-23a5-4780-b955-80a9452ae18c",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c7718530-8060-4d66-8d26-4afce8923540",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "e07838db-284b-4b4b-b039-1ced03785daa",
+          "platformName": "MK8",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "7597b614-c75a-4d25-b0b0-0b9681153a11",
+          "platformName": "MK8.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "662b7942-896f-4933-97fe-f0a419f6af92",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "cabin filter",
+        "pollen filter",
+        "cabin air filter",
+        "5Q0819669",
+        "interior filter"
+      ],
+      "notes": "Covers all MK7/MK7.5/MK8/MK8.5 Golf, GTI, Golf R, SportWagen, Alltrack, and GLI."
+    },
+    {
+      "id": "a84406e1-32b6-4687-a775-c4cc0b8bcc90",
+      "name": "Cabin Air Filter — MK5/MK6 (PQ35 Platform)",
+      "description": "Cabin/pollen filter for MK5 and MK6 Golf, GTI, Jetta, and related. Replace annually or every 15k miles.",
+      "category": "Filters & Fluids",
+      "subcategory": "Cabin Filters",
+      "partNumbers": [
+        {
+          "id": "dc9db9ad-6f15-4976-9536-49d84d12bd1a",
+          "number": "1K1819669",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "8f31fdf5-3419-41f6-ba65-a44eff63df21",
+          "platformName": "MK5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "bc8c724a-825e-4e07-9c88-ef6c5e2cc099",
+          "platformName": "MK6",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "cabin filter",
+        "pollen filter",
+        "1K1819669",
+        "MK5 cabin filter",
+        "MK6 cabin filter"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "45793d0c-d18e-4e93-97b4-6412034a9cad",
+      "name": "DSG Fluid — DQ250 6-Speed (MK5/MK6/MK7 GTI and Golf R)",
+      "description": "Fluid for DQ250 6-speed wet-clutch DSG. Used in MK5 GTI, MK6 GTI, MK6 Golf R, and MK7 GTI/Golf R (2015-2017 only). Do NOT use in DQ381.",
+      "category": "Transmission",
+      "subcategory": "Transmission Fluids",
+      "partNumbers": [
+        {
+          "id": "732cd221-ba82-416d-94d6-b50d16e9efa2",
+          "number": "G052182A2",
+          "manufacturer": "Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "6.0L required for full DQ250 service. Change with filter 02E305051C. NOT for DQ381.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, FCP Euro, community"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d4ad7cb3-12ed-4562-9cce-6a73de511d8d",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "DSG DQ250 only",
+          "notes": ""
+        },
+        {
+          "id": "6491556b-4651-4a80-be77-088404c40e05",
+          "platformName": "MK5",
+          "modelName": "R32",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "02E DSG — confirm correct spec by VIN",
+          "notes": ""
+        },
+        {
+          "id": "148755d7-eecb-467c-a667-3df721a5c8a0",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "DSG DQ250 only",
+          "notes": ""
+        },
+        {
+          "id": "91017b8f-8ede-4a0c-9ad1-ca93d7433544",
+          "platformName": "MK6",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "DSG DQ250 only",
+          "notes": ""
+        },
+        {
+          "id": "203af4d6-767e-4b7a-a027-46eb1dbb9d7e",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "DQ250 only",
+          "notes": ""
+        },
+        {
+          "id": "1419325b-4e80-4eba-ac77-176dadacf280",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "DQ250 only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "DSG fluid",
+        "DQ250",
+        "transmission fluid",
+        "G052182",
+        "gearbox fluid"
+      ],
+      "notes": "6.0L required for full DQ250 service. Change with filter 02E305051C. NOT for DQ381."
+    },
+    {
+      "id": "9e16c1e3-3b50-4069-9a19-6609d3c03c1d",
+      "name": "DSG Filter — DQ250 6-Speed",
+      "description": "Internal filter for DQ250 6-speed DSG. Replace with every fluid change — skipping the filter is incomplete service.",
+      "category": "Transmission",
+      "subcategory": "Transmission Filters",
+      "partNumbers": [
+        {
+          "id": "ee4acdb8-12fd-48e7-8c72-ff62be02a8ab",
+          "number": "02E305051C",
+          "manufacturer": "OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "DQ250 filter. Replace at every DSG fluid service.",
+          "verified": true,
+          "verifiedSource": "Community reference, ECS Tuning"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d45512dd-f2c3-4ff4-aae2-06729a15e948",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "3e57252f-48c4-4152-a442-670c70c6c081",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "552e1146-0b29-4f6c-b3f3-8c38ba9c6479",
+          "platformName": "MK6",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "dfcd9af6-1358-4476-948f-666aa647ca68",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "d0789f93-16eb-4e8b-a8a8-d8ea416b8950",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "DSG filter",
+        "DQ250 filter",
+        "02E305051"
+      ],
+      "notes": "DQ250 filter. Replace at every DSG fluid service."
+    },
+    {
+      "id": "9ecdf75a-bed7-4efa-944a-8d6e2a619994",
+      "name": "DSG Fluid — DQ381 7-Speed (MK7.5/MK8/MK8.5 GTI, Golf R, GLI)",
+      "description": "Fluid for DQ381 7-speed DSG. Different from DQ250 fluid — do NOT mix. Change every 40k miles.",
+      "category": "Transmission",
+      "subcategory": "Transmission Fluids",
+      "partNumbers": [
+        {
+          "id": "932c56dc-a537-4b8c-af73-8d472270d479",
+          "number": "G052529A2",
+          "manufacturer": "Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "e3e53eee-2c22-4e91-b033-10b326af425b",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b4b1fec3-5f45-432e-84a8-48af5c87be30",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "e1a5da18-da0c-4e4a-b90f-853f04f701f3",
+          "platformName": "MK7.5",
+          "modelName": "Alltrack",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD-equipped",
+          "notes": ""
+        },
+        {
+          "id": "ccd0292e-3e3b-40a5-beb8-e5837f70eeae",
+          "platformName": "MK8",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c1361c26-4626-422a-8c3d-81a7d5f7e6e8",
+          "platformName": "MK8",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c1c0cf3d-b09d-4666-98aa-998942b97d54",
+          "platformName": "MK8.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "cead7740-1f40-49cd-a1ed-6a57ef5ea686",
+          "platformName": "MK8.5",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "93d43bc2-a037-4fdb-805d-d189faa803a7",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "DSG fluid",
+        "DQ381",
+        "7-speed DSG fluid",
+        "G052529",
+        "transmission fluid"
+      ],
+      "notes": "DQ381-specific. NOT interchangeable with DQ250 fluid (G052182A2)."
+    },
+    {
+      "id": "6f6fa41b-25da-4ee0-893d-9fe224600ad1",
+      "name": "DSG Filter — DQ381 7-Speed",
+      "description": "Internal filter for DQ381 7-speed DSG. Replace at every fluid service.",
+      "category": "Transmission",
+      "subcategory": "Transmission Filters",
+      "partNumbers": [
+        {
+          "id": "30de618e-a15c-4fd8-8f11-9327aa823b08",
+          "number": "0CW325443A",
+          "manufacturer": "OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "DQ381 filter — required at every fluid change.",
+          "verified": true,
+          "verifiedSource": "Community reference"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "85c4c269-71d5-48be-b673-04a44100b395",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c259a3fe-3def-45c8-a44a-e4c901dd3578",
+          "platformName": "MK8",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "acce15b9-f19f-4d64-8923-240cecfd1ea0",
+          "platformName": "MK8.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "8f5c9921-bb0e-4ce4-8050-6b9eb653c727",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "DSG filter",
+        "DQ381 filter",
+        "0CW325443"
+      ],
+      "notes": "DQ381 filter — required at every fluid change."
+    },
+    {
+      "id": "b9554212-b8d9-49a6-b4dc-e37397023c66",
+      "name": "Manual Transmission Gear Oil (GL-4, All Manuals)",
+      "description": "Gear oil for all VW manual transmissions — 02J, 02A, 02M, 02Q, MQ350. Must be GL-4 spec — GL-5 additives damage the brass synchro rings.",
+      "category": "Transmission",
+      "subcategory": "Transmission Fluids",
+      "partNumbers": [
+        {
+          "id": "dabc4881-c54f-4571-b5f2-8b9e7880979a",
+          "number": "G052512A2",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "49950fcf-216b-42f5-9b9a-f8dd8c4a96fb",
+          "platformName": "MK4",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "02A / 02J / 02M manual",
+          "notes": ""
+        },
+        {
+          "id": "075379bf-6f85-4ee8-a349-9f0a4005806a",
+          "platformName": "MK5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "02J / 02Q / 02M manual",
+          "notes": ""
+        },
+        {
+          "id": "46231d3f-319c-447e-a862-5a3c283dc39d",
+          "platformName": "MK6",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "02Q / 02M manual",
+          "notes": ""
+        },
+        {
+          "id": "f04f3979-fe54-4b04-aa4d-a63030057807",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "MQ350 manual",
+          "notes": ""
+        },
+        {
+          "id": "05cdedea-be97-484d-b03d-b7ee58add2eb",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "MQ350 manual",
+          "notes": ""
+        },
+        {
+          "id": "a4654cbb-d61d-4b91-af99-ef0c0a489829",
+          "platformName": "MK8",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Manual",
+          "notes": ""
+        },
+        {
+          "id": "abf57206-17ff-4bde-9948-a0ccd8acdb9a",
+          "platformName": "MK8",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Manual",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "gear oil",
+        "manual transmission fluid",
+        "GL-4",
+        "G052512",
+        "gearbox oil"
+      ],
+      "notes": "Required for all VW manual gearboxes. GL-4 spec critical — GL-5 destroys synchro brass."
+    },
+    {
+      "id": "fe9d8a22-8ba5-4785-bd86-b42a1c09b728",
+      "name": "09G Automatic Transmission Fluid",
+      "description": "ATF for the 09G 6-speed torque converter automatic. Used in Golf 2.5, some SportWagen. Not for DSG.",
+      "category": "Transmission",
+      "subcategory": "Transmission Fluids",
+      "partNumbers": [
+        {
+          "id": "6a5f83ed-8ff1-4625-bbb4-87521349c9b9",
+          "number": "G052025A2",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "5dd3e160-33bf-4014-9c75-e164ec057c2b",
+          "platformName": "MK5",
+          "modelName": "Golf 2.5",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "09G automatic",
+          "notes": ""
+        },
+        {
+          "id": "db6f49aa-f735-4a0d-8c41-0897181ec9fe",
+          "platformName": "MK6",
+          "modelName": "Golf 2.5",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "09G automatic",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "09G fluid",
+        "automatic transmission fluid",
+        "ATF",
+        "G052025"
+      ],
+      "notes": "09G-specific ATF. Do NOT substitute other ATF."
+    },
+    {
+      "id": "779483d2-8c77-4b28-a85b-5369581d228d",
+      "name": "Haldex 4MOTION Rear Differential Fluid",
+      "description": "Haldex-specific fluid for all 4MOTION AWD models with Haldex rear coupling. Must be changed with filter every 20k miles. GL-4/GL-5 gear oil causes Haldex pump failure.",
+      "category": "Drivetrain",
+      "subcategory": "Differential Fluid",
+      "partNumbers": [
+        {
+          "id": "5c3fc6f8-481d-4cd7-8ca0-32b7216ef2b8",
+          "number": "G052175A2",
+          "manufacturer": "Genuine VW Haldex fluid",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Haldex-specific — GL-4 or GL-5 substitution causes pump failure. Change with filter 0AY525557.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, community"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "a77fde5f-6965-4d88-bfed-dd529c662fc8",
+          "platformName": "MK5",
+          "modelName": "R32",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Haldex",
+          "notes": ""
+        },
+        {
+          "id": "0baa8dfe-299d-4ea3-9cb6-d91aec928ab4",
+          "platformName": "MK6",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Haldex",
+          "notes": ""
+        },
+        {
+          "id": "f15fc8bf-6d57-4f65-8c8b-a92d24a728fe",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Haldex",
+          "notes": ""
+        },
+        {
+          "id": "598c8b9e-a1eb-4b2c-82d6-201b41fba49e",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Haldex",
+          "notes": ""
+        },
+        {
+          "id": "b4d6616b-1ba5-4180-a830-a6eea559d55b",
+          "platformName": "MK7.5",
+          "modelName": "Alltrack",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD-equipped only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "Haldex fluid",
+        "AWD fluid",
+        "4MOTION fluid",
+        "G052175",
+        "Haldex oil",
+        "rear diff"
+      ],
+      "notes": "Haldex-specific — GL-4 or GL-5 substitution causes pump failure. Change with filter 0AY525557."
+    },
+    {
+      "id": "70a0fa9d-4076-4368-baf4-576824ae16eb",
+      "name": "Haldex Filter",
+      "description": "Internal filter for the Haldex rear differential coupling. Must be replaced at every Haldex fluid service every 20k miles.",
+      "category": "Drivetrain",
+      "subcategory": "Differential Filter",
+      "partNumbers": [
+        {
+          "id": "c5530ae2-c360-48da-86e2-f5020cdf53bc",
+          "number": "0AY525557",
+          "manufacturer": "OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Required at every fluid change. Do not skip.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, community"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "f7298829-a872-45f6-9cca-a95051593a4a",
+          "platformName": "MK5",
+          "modelName": "R32",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b9c66b4e-807e-4a00-94b4-e0a064c2ae56",
+          "platformName": "MK6",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "ac5b0f77-f652-403c-8322-d99dbe4f198b",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "33796131-ae3e-401a-a122-94b7babc9276",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "bcb23146-1304-47a2-b4fe-fd9cbdcb6329",
+          "platformName": "MK7.5",
+          "modelName": "Alltrack",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD-equipped",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "Haldex filter",
+        "AWD filter",
+        "0AY525557"
+      ],
+      "notes": "Required at every fluid change. Do not skip."
+    },
+    {
+      "id": "0c86ebe8-8d82-43bd-8f74-491547ed9a62",
+      "name": "Brake Fluid — DOT 4 (All Models)",
+      "description": "VW specifies DOT 4 for all models. Replace every 2 years regardless of mileage — brake fluid is hygroscopic.",
+      "category": "Filters & Fluids",
+      "subcategory": "Brake Fluid",
+      "partNumbers": [
+        {
+          "id": "88be8278-41bd-42a1-9b34-1cf01d5b9d03",
+          "number": "B000750M3",
+          "manufacturer": "Genuine VW DOT 4",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d948938d-0872-4f49-95e6-2c0cec6ab2f5",
+          "platformName": "",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "All VW models"
+        }
+      ],
+      "searchTerms": [
+        "brake fluid",
+        "DOT 4",
+        "brake fluid change",
+        "hydraulic fluid"
+      ],
+      "notes": "Any quality DOT 4 meets spec (ATE, Motul, Castrol). DOT 5.1 acceptable if DOT 4 compatible."
+    },
+    {
+      "id": "62ffdb4c-c96c-4299-ba0a-cbe3678474a8",
+      "name": "Power Steering Fluid — G002000 (MK4/MK5 Hydraulic PS)",
+      "description": "Hydraulic power steering fluid for MK4 and early MK5 with traditional hydraulic racks. Wrong fluid causes seal swelling and leaks. Pentosin CHF 11S is the widely available equivalent.",
+      "category": "Filters & Fluids",
+      "subcategory": "Power Steering Fluid",
+      "partNumbers": [
+        {
+          "id": "9e1dc424-c14d-4fb7-a3e7-2919f823008b",
+          "number": "G002000A2",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "a86241ac-5b17-474d-90a8-ef0e5d58584e",
+          "platformName": "MK4",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "cc51a405-223c-4076-b1be-b8a9330b190c",
+          "platformName": "MK5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Hydraulic PS equipped only — not EPS"
+        }
+      ],
+      "searchTerms": [
+        "power steering fluid",
+        "G002000",
+        "CHF 11S",
+        "PS fluid",
+        "power steering"
+      ],
+      "notes": "G002000 spec required. Pentosin CHF 11S is the aftermarket equivalent."
+    },
+    {
+      "id": "74e93452-f86b-4c82-86f1-dd0f14c9285f",
+      "name": "Coolant — G13 (MK7/MK7.5/MK8 and newer)",
+      "description": "OEM coolant spec for all MK7-generation and newer. G13 is violet/purple. Compatible with G12+ (pink/purple). NOT compatible with G11 (green) or generic coolant.",
+      "category": "Cooling",
+      "subcategory": "Coolants",
+      "partNumbers": [
+        {
+          "id": "99b03be1-cae9-4988-a2dc-9b37676a724b",
+          "number": "G013A8J1G",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "c28e0505-535b-42db-a39a-5b34c199b265",
+          "number": "G013A8JM4",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "6fe0cb3e-133f-450b-93bc-f78be61b684b",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "4041aedf-290d-49b5-9636-5905fc662176",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "fdbbe565-be01-4d26-b244-9bbfdd3ab97c",
+          "platformName": "MK8",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "a86a5e78-dea7-4983-9dbe-2fc23e1b850d",
+          "platformName": "MK8.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "390c2242-a072-4ba8-8604-02b33ea712f9",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "coolant",
+        "antifreeze",
+        "G13",
+        "G013",
+        "radiator fluid"
+      ],
+      "notes": "G13 concentrate — dilute 50/50 with distilled water."
+    },
+    {
+      "id": "f5a3d940-6a1e-4f8e-baff-7ed5476af894",
+      "name": "Coolant — G12/G12+ (MK4/MK5/MK6)",
+      "description": "G12+ supersedes G12 and is backward compatible. Do NOT mix with G11 (green) — causes gel deposits.",
+      "category": "Cooling",
+      "subcategory": "Coolants",
+      "partNumbers": [
+        {
+          "id": "967c1159-e50a-4f2e-81bb-3d1b5191abf3",
+          "number": "G012A8GA4",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "849c9dc8-5994-4eb9-885e-a3bf89d9de67",
+          "platformName": "MK4",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "32220fc5-a644-48fa-99ce-9113901b40b0",
+          "platformName": "MK5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b34405d8-19c0-4c5b-a457-3dff482b2fa0",
+          "platformName": "MK6",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "coolant",
+        "antifreeze",
+        "G12",
+        "G12+",
+        "pink coolant"
+      ],
+      "notes": "Compatible with G12 (pink/red). NOT compatible with G11 (green)."
+    },
+    {
+      "id": "ac11d845-8927-4b8c-a170-22d99bb7ea2c",
+      "name": "Headlight Assembly — Left (Driver's Side), MK7.5 Golf R — LED",
+      "description": "OEM left/driver's side LED headlight for MK7.5 Golf R (2018-2019). The Golf R in the US came standard with LED headlights — different part numbers from the GTI halogen assemblies. VIN confirmation required before ordering.",
+      "category": "Lighting",
+      "subcategory": "Headlights",
+      "partNumbers": [
+        {
+          "id": "f164de28-9a88-4902-a848-ef150f89b5a9",
+          "number": "5GM941077",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [
+            "5GM941059"
+          ],
+          "supersededBy": "",
+          "notes": "MK7.5 Golf R left LED headlight. Confirmed parts.vw.com: 'Golf R; Left. LED. W/R, 2018-19'. Also fits Alltrack and SportWagen with LED. Cross-reference: 5GM941059.",
+          "verified": true,
+          "verifiedSource": "parts.vw.com"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "9bcd7c72-1e7d-4035-b5b1-4b6423eedd1e",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": 2018,
+          "yearEnd": 2019,
+          "position": "Left",
+          "variant": "LED — standard on US Golf R",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "headlight",
+        "headlamp",
+        "Golf R headlight",
+        "left headlight",
+        "5GM941077",
+        "5GM941059",
+        "LED headlight",
+        "R headlight"
+      ],
+      "notes": "MK7.5 Golf R left LED headlight. Confirmed parts.vw.com: 'Golf R; Left. LED. W/R, 2018-19'. Also fits Alltrack and SportWagen with LED. Cross-reference: 5GM941059."
+    },
+    {
+      "id": "23bd19b6-0807-4fcb-8c83-15d1c3b15b80",
+      "name": "Headlight Assembly — Left (Driver's Side), MK7/MK7.5 Halogen (GTI, Golf, SportWagen, Alltrack)",
+      "description": "OEM left/driver's side halogen headlight for MK7 and MK7.5 GTI, base Golf, SportWagen, and Alltrack. Also fits Golf R WITHOUT LED option (rare in US). VIN-specific — confirm headlight type before ordering. Does NOT have the LED DRL signature of the Golf R standard headlight.",
+      "category": "Lighting",
+      "subcategory": "Headlights",
+      "partNumbers": [
+        {
+          "id": "ca5b3bc1-c4c0-42de-b998-50e222b6d256",
+          "number": "5GM941005E",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "f1bfed38-4f8a-4d2c-b3fc-da1bc45375cc",
+          "number": "5GM941005C",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "e3dbe2d7-133e-4b09-a49e-15d9555eb3f2",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "position": "Left",
+          "variant": "Halogen",
+          "notes": ""
+        },
+        {
+          "id": "91159210-daf1-439c-990d-f03db4671b1f",
+          "platformName": "MK7.5",
+          "modelName": "SportWagen",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Left",
+          "variant": "Halogen",
+          "notes": ""
+        },
+        {
+          "id": "76623678-08e1-404b-85c3-5f375c11cfd9",
+          "platformName": "MK7.5",
+          "modelName": "Alltrack",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Left",
+          "variant": "Halogen",
+          "notes": ""
+        },
+        {
+          "id": "66964cc2-10a5-49f9-a803-7433c8cfe055",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "Left",
+          "variant": "Halogen",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "headlight",
+        "headlamp",
+        "GTI headlight",
+        "left headlight",
+        "5GM941005",
+        "halogen headlight",
+        "headlight assembly"
+      ],
+      "notes": "MK7.5 (2018-2021) halogen left. Confirmed parts.vw.com: fits Alltrack, e-Golf, Golf, Golf R (w/o LED), GTI, SportWagen. GTI description: 'Twin Halogen Lamps'."
+    },
+    {
+      "id": "5dd74f06-d673-4a7b-829a-00aa65bbfae1",
+      "name": "Headlight Assembly — Right (Passenger's Side), MK7.5 Golf R — LED",
+      "description": "OEM right/passenger's side LED headlight for MK7.5 Golf R (2018-2019). Confirmed parts.vw.com and FCP Euro user review ('exact match to my 2019 Golf R'). VIN confirmation required.",
+      "category": "Lighting",
+      "subcategory": "Headlights",
+      "partNumbers": [
+        {
+          "id": "e3b3d466-d29c-4aef-be8e-c39603e90757",
+          "number": "5GM941078",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d64424f5-c996-4562-9974-fa6fdc0b34fd",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": 2018,
+          "yearEnd": 2019,
+          "position": "Right",
+          "variant": "LED — standard on US Golf R",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "headlight",
+        "headlamp",
+        "Golf R headlight",
+        "right headlight",
+        "passenger headlight",
+        "5GM941078",
+        "5GM941060",
+        "R headlight",
+        "LED headlight"
+      ],
+      "notes": "MK7.5 Golf R right LED headlight. Confirmed parts.vw.com: 'Golf R; Right. LED. W/R, 2018-19'. FCP Euro user review confirms fit on 2019 Golf R. Cross-reference: 5GM941060."
+    },
+    {
+      "id": "bf6ca9af-5295-49c4-a2f8-6aa35090fcdb",
+      "name": "Headlight Assembly — Right (Passenger's Side), MK7/MK7.5 Halogen (GTI, Golf, SportWagen)",
+      "description": "OEM right/passenger's side halogen headlight for MK7/MK7.5 GTI and non-LED models. VIN-specific — confirm headlight type. Does not apply to Golf R with standard LED headlights.",
+      "category": "Lighting",
+      "subcategory": "Headlights",
+      "partNumbers": [
+        {
+          "id": "6ef20256-62b0-4a7e-aff7-df074ff477d2",
+          "number": "5GM941006E",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "0cf0d26d-f647-4175-8b0f-10e74d9197bc",
+          "number": "5GM941006C",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "759e422d-46e1-4b72-bd87-179096112f4d",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": 2018,
+          "yearEnd": 2021,
+          "position": "Right",
+          "variant": "Halogen",
+          "notes": ""
+        },
+        {
+          "id": "b8f0591d-bddd-4085-8c4d-56e3bab447f5",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": 2015,
+          "yearEnd": 2017,
+          "position": "Right",
+          "variant": "Halogen",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "headlight",
+        "headlamp",
+        "GTI headlight",
+        "right headlight",
+        "passenger headlight",
+        "5GM941006",
+        "halogen headlight"
+      ],
+      "notes": "MK7.5 halogen right headlight — inferred from left-side pattern (5GM941005E). Verify at parts.vw.com by VIN before ordering."
+    },
+    {
+      "id": "912377d7-deb4-424b-a395-ff82e24bf5ab",
+      "name": "Low Beam Headlight Bulb — H7 (Halogen Models)",
+      "description": "H7 55W halogen low beam bulb for MK5 through MK7.5 halogen-equipped cars. Not for LED or HID headlight cars.",
+      "category": "Lighting",
+      "subcategory": "Bulbs",
+      "partNumbers": [
+        {
+          "id": "1c30a43f-7f68-4afa-a48b-d0a95e5b2fce",
+          "number": "N10720001",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "7739c767-bbe5-4d8b-81c7-c73e3ca72375",
+          "platformName": "MK5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen only",
+          "notes": ""
+        },
+        {
+          "id": "d8dd4284-482d-48cc-9c11-75117dde42bd",
+          "platformName": "MK6",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen only",
+          "notes": ""
+        },
+        {
+          "id": "30434c26-d69b-4fc3-a1c3-53de4533a3b4",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen only",
+          "notes": ""
+        },
+        {
+          "id": "afb1b9da-972d-4dc8-a2f6-9e517c57195f",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "headlight bulb",
+        "H7",
+        "low beam",
+        "headlamp bulb",
+        "N10720001"
+      ],
+      "notes": "H7 55W standard. Any quality H7 (Osram Night Breaker, Philips X-treme Vision) fits. OEM number is just bulb spec."
+    },
+    {
+      "id": "22e1a119-c81d-48f2-bdb7-2c67aca10f66",
+      "name": "High Beam Bulb — HB3/9005 (MK7/MK7.5 Halogen)",
+      "description": "HB3 (9005) 55W high beam bulb for MK7/MK7.5 halogen dual-lamp headlights. Confirm bulb type against your specific headlight assembly.",
+      "category": "Lighting",
+      "subcategory": "Bulbs",
+      "partNumbers": [
+        {
+          "id": "5e5699e1-408f-4427-8fbd-66d232d730cb",
+          "number": "N10716001",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "52eda994-3413-460a-9211-96abb2b5390e",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen dual-lamp only",
+          "notes": ""
+        },
+        {
+          "id": "660c4f5e-75e0-44ac-a2ae-c2e53b26c53d",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen dual-lamp only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "high beam",
+        "HB3",
+        "9005",
+        "N10716001"
+      ],
+      "notes": "HB3/9005 high beam. Any quality HB3 55W fits."
+    },
+    {
+      "id": "63037640-58a1-4f09-b40e-63ff011234ec",
+      "name": "Fog Light Bulb — H8 (MK7/MK7.5 Factory Fogs)",
+      "description": "H8 35W bulb for factory fog lights. Fog-light-equipped trims only.",
+      "category": "Lighting",
+      "subcategory": "Bulbs",
+      "partNumbers": [
+        {
+          "id": "f26ce041-7e60-457c-8ebb-74102af36efc",
+          "number": "N10585201",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "388d6868-9cb5-4fb3-8eb9-940632b33def",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Fog-equipped trims only",
+          "notes": ""
+        },
+        {
+          "id": "82302783-e2d7-46bf-aaeb-a7a02ee9853d",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Fog-equipped trims only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "fog light",
+        "fog bulb",
+        "H8",
+        "N10585201"
+      ],
+      "notes": "H8 fog light bulb. Any quality H8 35W fits."
+    },
+    {
+      "id": "b867a104-f2a9-4ab1-8adb-2cae196dd2ed",
+      "name": "License Plate and Interior Dome/Map Light Bulb — W5W",
+      "description": "W5W (194) standard bulb for license plate lights and interior dome/map lights. LED upgrades are plug-and-play on most years.",
+      "category": "Lighting",
+      "subcategory": "Bulbs",
+      "partNumbers": [
+        {
+          "id": "76ac1451-bc04-4592-8a04-00daba41f00e",
+          "number": "N0177921",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "6500a93e-0183-4d01-ac21-ae9db713e893",
+          "platformName": "",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "All generations"
+        }
+      ],
+      "searchTerms": [
+        "license plate bulb",
+        "dome light",
+        "map light",
+        "interior light",
+        "W5W",
+        "194"
+      ],
+      "notes": "W5W/194 standard. LED W5W canbus-compatible bulbs are a common improvement. Check error-free spec to avoid warning lights."
+    },
+    {
+      "id": "76e1fabc-d304-4a05-8fee-66ec68643c74",
+      "name": "Turn Signal Bulb — PY21W Amber (Halogen Turn Signal Cars)",
+      "description": "Amber PY21W turn signal bulb. Verify your car has halogen turn signals before ordering — many later trims have LED indicators from the factory.",
+      "category": "Lighting",
+      "subcategory": "Bulbs",
+      "partNumbers": [
+        {
+          "id": "c6cf8944-8808-4a1f-8238-94eb4eba1444",
+          "number": "N10682801",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "627673cd-ee0a-4ebb-b74e-fb3ae7691669",
+          "platformName": "MK4",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "e9cd47ee-2e4a-4c52-bd19-7bfdf06850b3",
+          "platformName": "MK5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "fb2383dd-0e3f-4644-9748-3736ec882cd6",
+          "platformName": "MK6",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "eed98dbe-054b-4e5e-ab35-92ce17cf9e8a",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "Halogen turn signal — verify by trim",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "turn signal",
+        "indicator bulb",
+        "blinker",
+        "PY21W",
+        "amber",
+        "N10682801"
+      ],
+      "notes": "PY21W/BAU15S amber. Verify car has halogen (not LED) turn signals."
+    },
+    {
+      "id": "6ba45cd8-45d5-4ee9-b5f3-e5f706fc984e",
+      "name": "Front Wiper Blade — Driver's Side (MK7/MK7.5)",
+      "description": "Front driver's side beam wiper blade. 26\" for MK7/MK7.5.",
+      "category": "Body & Exterior",
+      "subcategory": "Wipers",
+      "partNumbers": [
+        {
+          "id": "019a1606-95be-42f8-a092-6c3d0ece7eae",
+          "number": "5G2955425",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "714596b0-ed8e-44b7-8350-423784b8cb28",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Driver's Side",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b69f3d41-31f4-4860-a4b6-b56b4c436bde",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Driver's Side",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "wiper blade",
+        "front wiper",
+        "driver wiper",
+        "5G2955425"
+      ],
+      "notes": "MK7/MK7.5 driver's side, 26\" (650mm) beam style."
+    },
+    {
+      "id": "fd319294-c94e-417b-a57a-6766dd2189e6",
+      "name": "Front Wiper Blade — Passenger's Side (MK7/MK7.5)",
+      "description": "Front passenger's side beam wiper blade. 19\" for MK7/MK7.5.",
+      "category": "Body & Exterior",
+      "subcategory": "Wipers",
+      "partNumbers": [
+        {
+          "id": "26ce33e9-d2f2-498e-a4f1-eade71438453",
+          "number": "5G2955426",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "06938542-78e6-4df1-b761-377c9d8e9eed",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Passenger's Side",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "5a3c2b81-c21d-4cdb-be34-5a92692a3b38",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Passenger's Side",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "wiper blade",
+        "front wiper",
+        "passenger wiper",
+        "5G2955426"
+      ],
+      "notes": "MK7/MK7.5 passenger's side, 19\" (475mm) beam style."
+    },
+    {
+      "id": "4112a1e6-0da1-4b98-aa9f-13a72991a367",
+      "name": "Plastic Oil Drain Plug — EA888 TSI/FSI (Single-Use Consumable)",
+      "description": "Single-use plastic drain plug for EA888-equipped cars. Must be replaced at every oil change — the sealing surface deforms on first use. 25 Nm maximum torque. Aluminum upgrade available.",
+      "category": "Hardware & Clips",
+      "subcategory": "Drain Plugs",
+      "partNumbers": [
+        {
+          "id": "4c678f99-b589-42fd-bbc6-c6c3da3fe9f3",
+          "number": "N90813202",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Single-use — replace at every oil change. 25 Nm MAXIMUM. Buy in bulk. Aluminum upgrade eliminates this failure mode permanently.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, community"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "b61291c6-7a45-477d-9abb-4050797cd734",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "a5138df6-d83e-49ec-914a-a7cf02783554",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "929ab93b-855f-4a5d-9975-b7b218ad6c32",
+          "platformName": "MK6",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "5389d4a3-a2d6-4ebe-8389-9f64893db8cc",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "9bb4535d-6684-42d3-9064-2d5d4dc04ed9",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "000dd70e-5d7f-4373-916c-a615c40c85ea",
+          "platformName": "MK8",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "drain plug",
+        "oil drain plug",
+        "plastic drain plug",
+        "N90813202"
+      ],
+      "notes": "Single-use — replace at every oil change. 25 Nm MAXIMUM. Buy in bulk. Aluminum upgrade eliminates this failure mode permanently."
+    },
+    {
+      "id": "626cf303-0890-42c7-a73c-fb33983cffe0",
+      "name": "Fender Liner and Panel Retaining Clips",
+      "description": "Plastic push-pin clips for wheel arch liners, underbody panels, and door sills. Stock up before any panel removal — they break easily.",
+      "category": "Hardware & Clips",
+      "subcategory": "Clips & Fasteners",
+      "partNumbers": [
+        {
+          "id": "328c640a-f263-4ee5-a81e-2aa7b9ff72d0",
+          "number": "N90777201",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Common push-pin clip. Verify size for specific application — multiple sizes are used across different panels.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, community"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "5f99272d-f0b6-4a85-b8c0-84e4263f6fa0",
+          "platformName": "",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Cross-generation — verify size by application"
+        }
+      ],
+      "searchTerms": [
+        "clips",
+        "push pins",
+        "retaining clips",
+        "fender liner clips",
+        "panel clips",
+        "N90777201"
+      ],
+      "notes": "Common push-pin clip. Verify size for specific application — multiple sizes are used across different panels."
+    },
+    {
+      "id": "0a4bff0c-6668-49de-a3eb-6cb5b852106a",
+      "name": "Battery — AGM (MK7/MK7.5/MK8 — AGM Required)",
+      "description": "AGM battery required for all MK7 and newer. Conventional flooded batteries fail rapidly. Must register via VCDS or OBDeleven after replacement so alternator charges correctly.",
+      "category": "Electrical",
+      "subcategory": "Battery",
+      "partNumbers": [
+        {
+          "id": "aaf6dfaf-2911-4c41-a5b7-2463144f3305",
+          "number": "000915105DK",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "6c35aee5-b2fb-4a4f-aa5b-071688c965c6",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AGM required",
+          "notes": ""
+        },
+        {
+          "id": "d0915099-5219-4160-ad7c-bffa9ac3c015",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AGM required",
+          "notes": ""
+        },
+        {
+          "id": "600f07cc-eae2-41e9-b7d8-ae982578c1a2",
+          "platformName": "MK8",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AGM required",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "battery",
+        "AGM battery",
+        "12V battery",
+        "000915105",
+        "car battery"
+      ],
+      "notes": "Standard GTI spec. Confirm capacity by VIN. Battery registration required after replacement. Do not substitute conventional flooded battery."
+    },
+    {
+      "id": "2f198a08-fa6f-47ae-bf0e-d1582634a8c1",
+      "name": "Front Sway Bar End Links (MK7/MK7.5)",
+      "description": "Front sway bar end links. Replace in pairs. Length varies with sport suspension vs standard — confirm by VIN.",
+      "category": "Suspension & Steering",
+      "subcategory": "Sway Bar Links",
+      "partNumbers": [
+        {
+          "id": "aa49d7a1-0187-42a9-a087-e4324ba9760d",
+          "number": "5Q0411315L",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "MK7/MK7.5 front end links. Replace in pairs. Confirm by VIN — sport suspension uses different length link.",
+          "verified": false,
+          "verifiedSource": "Verify at parts.vw.com by VIN — sport vs standard suspension differs"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "6471c708-f790-4151-858c-76c700c34153",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "7d02702c-b2c0-4c4c-b309-c0698a5c3261",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "end links",
+        "sway bar links",
+        "anti-roll bar links",
+        "5Q0411315",
+        "stabilizer links"
+      ],
+      "notes": "MK7/MK7.5 front end links. Replace in pairs. Confirm by VIN — sport suspension uses different length link."
+    },
+    {
+      "id": "f82b1570-5a36-4671-a0b9-32680d3ab536",
+      "name": "Cabin Blower Motor (MK7/MK7.5)",
+      "description": "HVAC blower motor. Check fuse F39 and clear cowl debris inlet before replacing motor — debris stalling the motor often blows the fuse. Known B10BE fault code in MK7.",
+      "category": "HVAC",
+      "subcategory": "Blower & Fan",
+      "partNumbers": [
+        {
+          "id": "210ffc88-c06c-47ef-925a-477568c6e888",
+          "number": "1K2820015L",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "MK7/MK7.5 blower motor. Check fuse and debris first before ordering.",
+          "verified": true,
+          "verifiedSource": "Community, ECS Tuning"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "259bba29-5f98-4c20-8ea3-a566d64cbdc5",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "9906650c-7332-42a8-ad3f-6b3c2298f981",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "blower motor",
+        "fan motor",
+        "HVAC fan",
+        "B10BE",
+        "1K2820015",
+        "heater fan",
+        "cabin fan"
+      ],
+      "notes": "MK7/MK7.5 blower motor. Check fuse and debris first before ordering."
+    },
+    {
+      "id": "d9352e73-b2bb-4e8c-bd2a-348cd7938518",
+      "name": "Upstream O2 Sensor (Pre-Cat Wideband) — MK7/MK7.5 GTI, Golf R, SportWagen, Alltrack",
+      "description": "Pre-catalytic converter wideband oxygen sensor for all MK7/MK7.5 MQB platform 2.0T models. Monitors air/fuel ratio upstream of the cat. OEM Bosch. Failure causes P0171, P0172, or P2187 codes.",
+      "category": "Engine",
+      "subcategory": "Oxygen Sensors",
+      "partNumbers": [
+        {
+          "id": "428e31c7-118b-48c4-a021-4920f8c10915",
+          "number": "06K906262C",
+          "manufacturer": "Bosch OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Upstream/pre-cat wideband O2 sensor. Confirmed FCP Euro for Golf, Golf Alltrack, Golf SportWagen Gen3. Most common upstream O2 for MK7/MK7.5.",
+          "verified": true,
+          "verifiedSource": "FCP Euro"
+        },
+        {
+          "id": "2aabc333-bb4f-4b1c-a273-01bfcca818c4",
+          "number": "06K906262CS",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d3e47f52-4432-4570-b146-53d1d3196396",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "e932d7cc-ca5a-4da9-bed0-f7df869c87dc",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "caf67a2a-0d5c-4d5f-beee-8e6bba2698eb",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "O2 sensor",
+        "oxygen sensor",
+        "upstream O2",
+        "pre-cat",
+        "lambda sensor",
+        "06K906262",
+        "P0171",
+        "P0172",
+        "wideband"
+      ],
+      "notes": "Upstream/pre-cat wideband O2 sensor. Confirmed FCP Euro for Golf, Golf Alltrack, Golf SportWagen Gen3. Most common upstream O2 for MK7/MK7.5."
+    },
+    {
+      "id": "953da7c0-de83-4d73-af8b-8ec728fb188b",
+      "name": "Downstream O2 Sensor (Post-Cat) — MK7/MK7.5 GTI, Golf R",
+      "description": "Post-catalytic converter narrowband oxygen sensor for MK7/MK7.5. Monitors catalytic converter efficiency. Failure causes P0420, P0421 (cat efficiency) codes. OEM Genuine VW.",
+      "category": "Engine",
+      "subcategory": "Oxygen Sensors",
+      "partNumbers": [
+        {
+          "id": "e1fbd320-ff7c-48f1-ac80-399bdb765a3a",
+          "number": "06K906265C",
+          "manufacturer": "Genuine VW / Denso OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Downstream/post-cat O2 sensor for GTI, Golf R, Arteon, Jetta, TT Quattro. Confirmed FCP Euro and ECS Tuning.",
+          "verified": true,
+          "verifiedSource": "FCP Euro, ECS Tuning"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "9e9cdbc6-544c-4eb3-9b98-fb36d498d9c4",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Downstream / Post-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "d0f93a54-dbce-4bf3-9f60-b35699aefaff",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Downstream / Post-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "57703170-bf48-4faa-b45f-61c0a5401297",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Downstream / Post-Cat",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "O2 sensor",
+        "oxygen sensor",
+        "downstream O2",
+        "post-cat",
+        "P0420",
+        "catalyst efficiency",
+        "06K906265"
+      ],
+      "notes": "Downstream/post-cat O2 sensor for GTI, Golf R, Arteon, Jetta, TT Quattro. Confirmed FCP Euro and ECS Tuning."
+    },
+    {
+      "id": "ca6a50d5-3e35-494e-b7a6-b82a912ab8e8",
+      "name": "Upstream O2 Sensor — MK5/MK6 GTI (FSI/TSI)",
+      "description": "Pre-catalytic converter oxygen sensor for MK5 GTI (BPY FSI) and MK6 GTI (EA888 Gen 1/2 TSI). Failure causes P0171, P0172, or rich/lean condition codes.",
+      "category": "Engine",
+      "subcategory": "Oxygen Sensors",
+      "partNumbers": [
+        {
+          "id": "1909325d-d78f-4f8a-926f-5d733bc137e4",
+          "number": "06J906262T",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "83c14741-a564-4323-8fca-e24ca544180d",
+          "number": "06J906262AA",
+          "manufacturer": "Bosch OEM",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Alternate upstream O2 for Eos, Golf, GTI, Jetta, Passat — verify by VIN which revision applies to your car.",
+          "verified": true,
+          "verifiedSource": "FCP Euro"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "3b98f6eb-4af7-4596-8424-8158a6d650ef",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "d4bcc65b-b1dc-4208-981a-2ddeaa199cea",
+          "platformName": "MK5",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "67aa19ed-079e-4991-b8af-48f5691c11dd",
+          "platformName": "MK6",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "9dd86811-bfa6-4333-a454-0f1ed2beefb1",
+          "platformName": "MK6",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Upstream / Pre-Cat",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "O2 sensor",
+        "oxygen sensor",
+        "upstream O2",
+        "06J906262",
+        "P0171",
+        "MK5 O2",
+        "MK6 O2"
+      ],
+      "notes": "Upstream O2 sensor for CC, Eos, GTI, Jetta, Passat — covers MK5/MK6 FSI and TSI era. Confirmed FCP Euro."
+    },
+    {
+      "id": "0942e916-f354-4e52-94f2-43e3e24e27d1",
+      "name": "Valve Cover Gasket — MK5 GTI (BPY FSI)",
+      "description": "Valve cover gasket set for MK5 GTI with BPY 2.0T FSI engine. Oil leaks from the valve cover are common on high-mileage FSI engines. Replace with the full kit including hardware.",
+      "category": "Engine",
+      "subcategory": "Gaskets & Seals",
+      "partNumbers": [
+        {
+          "id": "6cf579f2-7770-41ca-a438-d37be89eb86d",
+          "number": "06F103483D",
+          "manufacturer": "Genuine VW/Audi",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "MK5 GTI BPY FSI valve cover gasket. Confirmed FCP Euro and ECS Tuning for FSI engine. Not for TSI engines.",
+          "verified": true,
+          "verifiedSource": "FCP Euro, ECS Tuning"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "d5eac63c-96d3-4cc1-ad8e-ebc12d9da72a",
+          "platformName": "MK5",
+          "modelName": "GTI",
+          "yearStart": 2006,
+          "yearEnd": 2009,
+          "position": "",
+          "variant": "BPY FSI only",
+          "notes": ""
+        },
+        {
+          "id": "aec066d1-ab65-4028-9854-4c62c2d970c3",
+          "platformName": "MK5",
+          "modelName": "GLI",
+          "yearStart": 2006,
+          "yearEnd": 2009,
+          "position": "",
+          "variant": "BPY FSI only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "valve cover gasket",
+        "oil leak",
+        "06F103483",
+        "BPY gasket",
+        "FSI valve cover",
+        "cam cover gasket"
+      ],
+      "notes": "MK5 GTI BPY FSI valve cover gasket. Confirmed FCP Euro and ECS Tuning for FSI engine. Not for TSI engines."
+    },
+    {
+      "id": "856f588d-4e15-43d0-b0d0-9e5445aaa71b",
+      "name": "Cam Bridge / Timing Cover Gasket — MK7/MK7.5 GTI Gen3 EA888",
+      "description": "The EA888 Gen3 does not have a traditional valve cover gasket — oil leaks come from the cam bridge (cam cage) and timing cover gasket. The upper timing cover gasket seals the cam bridge to the cylinder head. Replace with the complete cam bridge reseal kit including sealant.",
+      "category": "Engine",
+      "subcategory": "Gaskets & Seals",
+      "partNumbers": [
+        {
+          "id": "c08b8ed8-8e33-49c6-9939-8da10d0b1088",
+          "number": "06K103483",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "8d12164c-7dc5-4904-8f0c-e9f0452aa6db",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "All Gen3 EA888 2.0T models"
+        },
+        {
+          "id": "9af5853a-cb55-45a6-bcbb-b5440d9d79ac",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "All Gen3 EA888 2.0T models"
+        },
+        {
+          "id": "0edf771f-8c26-42b0-a8a2-b340627acfe8",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "valve cover gasket",
+        "cam bridge",
+        "cam cage",
+        "oil leak",
+        "timing cover gasket",
+        "06K103483",
+        "Gen3 oil leak"
+      ],
+      "notes": "Upper timing chain cover / cam bridge gasket for Gen3 EA888. Confirmed FCP Euro and ShopDAP. Oil leaks on Gen3 typically come from here, NOT a traditional valve cover gasket."
+    },
+    {
+      "id": "d0795d8e-32e7-4e0d-9e78-6c59a63740e9",
+      "name": "Dogbone / Pendulum Engine Mount — MK7/MK7.5 GTI, Golf R, SportWagen, Alltrack",
+      "description": "Lower pendulum engine mount (dogbone mount) for MQB platform cars. This is the most common engine mount to replace on high-mileage GTI and Golf R. Worn mounts cause vibration, clunking on acceleration, and power loss to the drivetrain. Upgraded solid mounts available but increase NVH.",
+      "category": "Engine",
+      "subcategory": "Engine Mounts",
+      "partNumbers": [
+        {
+          "id": "bc9ca9a8-2808-40a3-9043-225a4c5edbdf",
+          "number": "5Q0199555BJ",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Current revision pendulum mount for MQB platform. Confirmed ECS Tuning for MK7 Golf TDI and related MQB models. Verify revision letter by VIN — BJ is current for most applications.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning"
+        },
+        {
+          "id": "c354d336-34de-4ddf-9070-82723c06c2ab",
+          "number": "5Q0199555AH",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "ce074d4e-0967-4b59-bd1c-b5be605c4eaf",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "All MK7 MQB models"
+        },
+        {
+          "id": "272b1d24-6f07-45cd-8696-66238e3587d4",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "All MK7.5 MQB models"
+        },
+        {
+          "id": "425af0d0-5870-4d64-ad10-60994044faf5",
+          "platformName": "GLI",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "dogbone mount",
+        "pendulum mount",
+        "engine mount",
+        "transmission mount",
+        "5Q0199555",
+        "vibration",
+        "clunk acceleration"
+      ],
+      "notes": "Current revision pendulum mount for MQB platform. Confirmed ECS Tuning for MK7 Golf TDI and related MQB models. Verify revision letter by VIN — BJ is current for most applications."
+    },
+    {
+      "id": "a0efdc41-d24e-4d47-8e60-c843de783cfc",
+      "name": "Front Engine Mount (Driver Side) — MK7/MK7.5",
+      "description": "Left/driver's side front engine mount for MK7/MK7.5 MQB platform. Worn front mounts cause vibration at idle and clunking. Replace in pairs with the passenger side when one fails.",
+      "category": "Engine",
+      "subcategory": "Engine Mounts",
+      "partNumbers": [
+        {
+          "id": "e511c2a3-ae2b-433d-804c-16e350209717",
+          "number": "5Q0199262BK",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Front left engine mount. Confirmed ECS Tuning for MK7 platform. Verify by VIN as revision letters vary by model and year.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "aa647556-55d4-449d-991f-cdc71d8459bf",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Left / Driver Side",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "b520f82e-383a-4d54-bc05-41d128d6523d",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Left / Driver Side",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "engine mount",
+        "motor mount",
+        "front mount",
+        "driver mount",
+        "5Q0199262",
+        "vibration"
+      ],
+      "notes": "Front left engine mount. Confirmed ECS Tuning for MK7 platform. Verify by VIN as revision letters vary by model and year."
+    },
+    {
+      "id": "51e96945-e8f4-4daf-8ee7-8f41079cdd43",
+      "name": "Coolant Flange / Thermostat Housing — MK4 1.8T",
+      "description": "Plastic coolant flange on the back of the cylinder head — the single most common cooling system failure on the MK4 1.8T. The plastic cracks and weeps coolant. Aluminum upgrade eliminates this failure mode permanently. OEM plastic is a temp fix — aluminum is the permanent solution.",
+      "category": "Cooling",
+      "subcategory": "Thermostat & Housing",
+      "partNumbers": [
+        {
+          "id": "7baeb95d-9f68-41f7-9092-5abd248c77d9",
+          "number": "06A121111",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "a85fe5d8-6c91-4790-821d-127144c3b675",
+          "number": "06A121111A",
+          "manufacturer": "OEM alternate revision",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Alternate revision of coolant flange for MK4 Golf 1.8T transverse. Verify exact part at ECS Tuning Coolant Flanges category by engine code and transmission — AWP manual uses different part than AWW/AWD.",
+          "verified": false,
+          "verifiedSource": "Verify at ECS Tuning by engine code and transmission"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "5a815a8e-59aa-4c14-8eb5-37885baae036",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD/AWW/AWP 1.8T",
+          "notes": ""
+        },
+        {
+          "id": "068e7b49-cabc-46cc-9f1f-dfd7c52936e5",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWP 1.8T",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "coolant flange",
+        "thermostat housing",
+        "coolant leak",
+        "06B121121",
+        "06B121111",
+        "MK4 cooling",
+        "aluminum flange"
+      ],
+      "notes": "Thermostat housing / coolant flange for transverse MK4 1.8T. 06A prefix is for transverse Golf/Jetta (NOT 06B which is longitudinal Audi/Passat). Part varies by engine code (AWD/AWW vs AWP) AND transmission — ECS Tuning coolant flanges page requires selecting exact engine code and transmission to find the right part."
+    },
+    {
+      "id": "9055d696-54bf-4aed-a505-b6e68d74b20f",
+      "name": "Thermostat — MK4 1.8T (87°C)",
+      "description": "Engine thermostat for MK4 1.8T. VW spec is 87°C. Replace at every major cooling system service or whenever overheating symptoms appear. The thermostat on the MK4 1.8T is separate from the coolant flange housing.",
+      "category": "Cooling",
+      "subcategory": "Thermostat & Housing",
+      "partNumbers": [
+        {
+          "id": "48996c5c-271f-4b4c-9c04-b8b735fc7e89",
+          "number": "06B121113B",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "4e747621-3b22-4cf9-bf28-e50339b2d688",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD/AWW/AWP",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "thermostat",
+        "cooling",
+        "87 degree",
+        "06B121113",
+        "MK4 thermostat"
+      ],
+      "notes": "87°C thermostat for MK4 1.8T. B suffix is current — verify by VIN. Always replace with full kit including new O-ring."
+    },
+    {
+      "id": "8af619fb-9e5e-4d52-8f8c-e53a9521863f",
+      "name": "Timing Belt Kit — MK4 1.8T AWD/AWW/AWP (Transverse)",
+      "description": "Complete timing belt service kit for MK4 Golf/GTI/Jetta 1.8T transverse engines. Change every 60k miles — interference engine; belt failure destroys the engine. OEM quality gates or Continental only. Includes timing belt, tensioner roller, tensioner damper, and water pump.",
+      "category": "Engine",
+      "subcategory": "Timing Belt",
+      "partNumbers": [
+        {
+          "id": "e8bab766-d37b-4421-b018-d05533a0c8ec",
+          "number": "06B109119A",
+          "manufacturer": "Continental OEM timing belt",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "5a6735b0-b365-4049-b3dd-3948e600d04c",
+          "number": "06B106243D",
+          "manufacturer": "OEM tensioner roller",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Timing belt tensioner roller for transverse 1.8T. Confirmed Techtonics Tuning.",
+          "verified": true,
+          "verifiedSource": "Techtonics Tuning"
+        },
+        {
+          "id": "ca71bbef-11c8-4c17-a280-fcddd93a344b",
+          "number": "06B109477",
+          "manufacturer": "OEM tensioner damper",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Timing belt tension damper for transverse 1.8T. Confirmed Techtonics Tuning.",
+          "verified": true,
+          "verifiedSource": "Techtonics Tuning"
+        },
+        {
+          "id": "7101d6c3-9dfb-4304-b8a0-8585a93c0283",
+          "number": "06A121011L",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "9a7b8f99-ab97-431c-838b-e19248af74cd",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": 1999,
+          "yearEnd": 2006,
+          "position": "",
+          "variant": "AWD/AWW/AWP — transverse 1.8T ONLY",
+          "notes": ""
+        },
+        {
+          "id": "a18a475a-77d3-485c-8023-a7e25536a19a",
+          "platformName": "MK4",
+          "modelName": "GLI",
+          "yearStart": 2004,
+          "yearEnd": 2005,
+          "position": "",
+          "variant": "AWP transverse 1.8T",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "timing belt",
+        "timing belt kit",
+        "06B109119",
+        "water pump",
+        "1.8T timing",
+        "AWP timing",
+        "interference engine",
+        "60k service"
+      ],
+      "notes": "Transverse 1.8T timing belt — confirmed for AWW/AWP/AWD. Do NOT use 038-prefix belt (that is for longitudinal B5 Passat/Audi A4 engine). Continental or Gates quality minimum."
+    },
+    {
+      "id": "972255f0-544f-4f0b-b8c3-36b28dad7cbe",
+      "name": "Intake Manifold Gaskets — MK7/MK7.5 GTI (Gen3 EA888)",
+      "description": "Intake manifold gaskets for MK7/MK7.5 Gen3 EA888. Must be replaced when removing the intake manifold for walnut blasting or other work — reusing old gaskets causes boost/vacuum leaks.",
+      "category": "Engine",
+      "subcategory": "Gaskets & Seals",
+      "partNumbers": [
+        {
+          "id": "aa5823f5-a4c3-4d1e-8649-609528b2d8e3",
+          "number": "06J133185",
+          "manufacturer": "Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Intake manifold gasket for Gen3 EA888. Buy a set — they are low cost and not reusable after removal. Confirm fitment by VIN.",
+          "verified": true,
+          "verifiedSource": "ECS Tuning, community reference"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "9b8da9c6-8d1b-42af-81fc-4f59eb3eeba5",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "7112faa8-8f64-4dff-a97e-e1c8d0b64d46",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "intake manifold gasket",
+        "06J133185",
+        "walnut blast",
+        "intake gasket",
+        "manifold seal"
+      ],
+      "notes": "Intake manifold gasket for Gen3 EA888. Buy a set — they are low cost and not reusable after removal. Confirm fitment by VIN."
+    },
+    {
+      "id": "47396bd7-ba14-4adf-8a49-cf1a72ed3cd3",
+      "name": "Serpentine / Accessory Drive Belt — MK7/MK7.5 GTI, Golf R",
+      "description": "Accessory drive belt for MK7/MK7.5 EA888 Gen3. Drives the alternator, power steering pump (if equipped), and A/C compressor. Replace every 60-80k miles or at any sign of cracking or squealing.",
+      "category": "Engine",
+      "subcategory": "Belts",
+      "partNumbers": [
+        {
+          "id": "ee0b4664-bfe8-488d-b556-f79d9309dd0d",
+          "number": "5Q0260849C",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "ed5e202d-a199-4cda-a5b6-a3e0bbd58a71",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Verify by VIN and A/C equipment"
+        },
+        {
+          "id": "325a8ff2-bd61-49a2-b7b6-2071580f079c",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Verify by VIN"
+        }
+      ],
+      "searchTerms": [
+        "serpentine belt",
+        "drive belt",
+        "accessory belt",
+        "alternator belt",
+        "squealing belt",
+        "5Q0260849"
+      ],
+      "notes": "Accessory belt for MK7/MK7.5 EA888. Confirm exact revision and A/C configuration by VIN — cars with and without A/C may use different belt lengths."
+    },
+    {
+      "id": "4e57e010-957e-4402-82f0-cf739e425faf",
+      "name": "Serpentine / Accessory Drive Belt — MK4 1.8T",
+      "description": "Accessory drive belt for MK4 1.8T. Drives alternator, power steering pump, and A/C. Belt size varies with A/C and power steering delete configurations.",
+      "category": "Engine",
+      "subcategory": "Belts",
+      "partNumbers": [
+        {
+          "id": "9cf1c29c-eeff-4990-b0cd-8bd536db2c50",
+          "number": "038903137E",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "b24db2c8-274c-40fa-b8e5-4be78969acc5",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "AWD/AWW/AWP with A/C and power steering",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "serpentine belt",
+        "accessory belt",
+        "drive belt",
+        "038903137",
+        "alternator belt"
+      ],
+      "notes": "Standard 1.8T accessory belt with full accessories (A/C + P/S). For delete configurations see VWVortex 1.8T FAQ for belt sizing."
+    },
+    {
+      "id": "6e7e97fe-f4da-4ee0-b0f4-2451d8266dfc",
+      "name": "Fuel Filter — MK4 1.8T and 2.0",
+      "description": "Inline fuel filter for MK4 Golf. Replace every 20k miles — VW labels this a lifetime filter, which is incorrect. Clogged fuel filters cause hard starts, misfires, and lean codes. Located under the car near the rear axle.",
+      "category": "Fuel System",
+      "subcategory": "Fuel Filter",
+      "partNumbers": [
+        {
+          "id": "76a9ce37-8134-4d80-b3f1-85292691b5da",
+          "number": "1J0201511B",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "194da320-c066-424c-ac7a-660ec43de279",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "1.8T and 2.0 gasoline",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "fuel filter",
+        "1J0201511",
+        "fuel filter replacement",
+        "hard start",
+        "MK4 fuel"
+      ],
+      "notes": "Fuel filter for MK4 1.8T and 2.0. Replace every 20k miles. Mann cross: WK842/2."
+    },
+    {
+      "id": "6a47341c-e78c-4fde-b065-da059baf1bea",
+      "name": "Fuel Pump — In-Tank (MK4 1.8T/2.0/VR6)",
+      "description": "In-tank electric fuel pump for MK4. Located under the rear right passenger seat cushion — no need to lower the tank to access. Failure causes hard starts, poor performance, and P0087 codes.",
+      "category": "Fuel System",
+      "subcategory": "Fuel Pump",
+      "partNumbers": [
+        {
+          "id": "de82280a-7bba-4de0-a525-ae90728df68e",
+          "number": "1J0919087A",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "157ce386-2bfa-43b7-a287-bf59ffd9f75a",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "1.8T, 2.0, VR6",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "fuel pump",
+        "in-tank pump",
+        "1J0919087",
+        "P0087",
+        "fuel pressure",
+        "hard start"
+      ],
+      "notes": "In-tank fuel pump for MK4 1.8T, 2.0, and VR6. Access under rear right passenger seat. Confirm current revision by VIN."
+    },
+    {
+      "id": "43a49b9b-e9ad-48e3-8a7e-29b1d6cdba42",
+      "name": "Radiator — MK7/MK7.5 GTI, Golf R",
+      "description": "Main engine cooling radiator for MK7/MK7.5 MQB platform. OEM plastic/aluminum construction. Upgrade to all-aluminum aftermarket available for track use. Replace if leaking or after any front-end collision.",
+      "category": "Cooling",
+      "subcategory": "Radiator",
+      "partNumbers": [
+        {
+          "id": "c547ecd6-5a0c-4acd-b911-42ac7943d8cb",
+          "number": "5Q0121251EP",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [
+            "5Q0121251EK"
+          ],
+          "supersededBy": "",
+          "notes": "Current radiator for MK7/MK7.5 GTI and Golf R. Confirmed parts.vw.com: fits A3, Golf, GTI, S3, SportWagen, TT. Cross-references: 5Q0121251FN, 5Q0121251GN. DSG-equipped cars may have integrated ATF cooler — confirm by VIN.",
+          "verified": true,
+          "verifiedSource": "parts.vw.com"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "67336f0f-166c-4010-a550-37e9e200798b",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "a75f8635-0ca4-469d-88d6-d5fd539693b5",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "0f9047f7-98a1-44d3-9fcf-8686ce6a1776",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "a4639e42-875c-46c3-9457-2345d4c6f906",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "radiator",
+        "cooling radiator",
+        "5Q0121251",
+        "coolant leak",
+        "radiator replacement"
+      ],
+      "notes": "Current radiator for MK7/MK7.5 GTI and Golf R. Confirmed parts.vw.com: fits A3, Golf, GTI, S3, SportWagen, TT. Cross-references: 5Q0121251FN, 5Q0121251GN. DSG-equipped cars may have integrated ATF cooler — confirm by VIN."
+    },
+    {
+      "id": "4a923089-d9bc-42b3-af63-8d6155547a00",
+      "name": "Coolant Expansion Tank — MK7/MK7.5",
+      "description": "Coolant overflow/expansion reservoir for MK7/MK7.5. The plastic tanks crack with age and heat cycles. Always replace the cap and sensor at the same time.",
+      "category": "Cooling",
+      "subcategory": "Expansion Tank",
+      "partNumbers": [
+        {
+          "id": "1426f5a4-36e2-41ce-a5c9-a4c40a9901d7",
+          "number": "5Q0121407H",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "MK7/MK7.5 coolant expansion tank. Confirm by VIN. Replace cap and low coolant sensor when replacing tank.",
+          "verified": false,
+          "verifiedSource": "Community reference — verify at parts.vw.com by VIN"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "0c3532e5-5046-4a5e-b5fb-bd12ab946e0f",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c7ccc4f1-adbb-49a0-8d62-676163329953",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "coolant tank",
+        "expansion tank",
+        "overflow tank",
+        "coolant reservoir",
+        "5Q0121407"
+      ],
+      "notes": "MK7/MK7.5 coolant expansion tank. Confirm by VIN. Replace cap and low coolant sensor when replacing tank."
+    },
+    {
+      "id": "23ddc9de-3e01-4da5-b1ff-3467b2be94c2",
+      "name": "Front Lower Control Arm — MK7/MK7.5",
+      "description": "Front lower control arm for MK7/MK7.5. Includes the integrated ball joint. Replace when the ball joint is worn (clunking or play when checking at 10 and 2 o'clock) or when the control arm bushing is cracked. Replace in pairs.",
+      "category": "Suspension & Steering",
+      "subcategory": "Control Arms",
+      "partNumbers": [
+        {
+          "id": "d550166f-b25f-4672-a091-a3b2c71a6c88",
+          "number": "5QM407151A",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "ba734129-9894-4576-8874-8ed1c4cf1562",
+          "number": "5QM407152A",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "f065fdbe-6499-4c61-a0e7-ffbe823d7cf1",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Verify by VIN"
+        },
+        {
+          "id": "fa37517f-6f82-47ac-b239-6c0563156c3c",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Verify by VIN"
+        }
+      ],
+      "searchTerms": [
+        "control arm",
+        "lower control arm",
+        "ball joint",
+        "5Q0407151",
+        "5Q0407152",
+        "front suspension",
+        "clunking"
+      ],
+      "notes": "Front left lower control arm for MK7/MK7.5. Confirmed parts.vw.com and FCP Euro. Cross-references: 5QM407151C (current). NOTE: prefix is 5QM not 5Q0 — 5Q0407151 is wrong for this application."
+    },
+    {
+      "id": "90b72956-5e22-44f6-9986-4ca5beb41c53",
+      "name": "Front Lower Control Arm — MK4 Golf/GTI",
+      "description": "Front lower control arm for MK4 Golf and GTI. Includes ball joint. Replace in pairs when ball joint is worn or bushing is cracked. Ball joint failure is dangerous — inspect at every brake job.",
+      "category": "Suspension & Steering",
+      "subcategory": "Control Arms",
+      "partNumbers": [
+        {
+          "id": "ac51aec7-dfe0-4327-9758-da388c17d505",
+          "number": "1J0407151G",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "b58395b9-99aa-49ba-a968-fbda4b22e16d",
+          "number": "1J0407152G",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "83ec7423-a7ed-415c-8fc1-4fd210a777ae",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "control arm",
+        "lower control arm",
+        "ball joint",
+        "1J0407151",
+        "1J0407152",
+        "MK4 suspension"
+      ],
+      "notes": "Front right lower control arm for MK4. Includes ball joint. Confirm revision by VIN."
+    },
+    {
+      "id": "c1a06a78-ea96-4cee-89fd-ce394df38a54",
+      "name": "Front Wheel Bearing / Hub Assembly — MK4",
+      "description": "Front wheel bearing for MK4 Golf. Press-in bearing design — requires a press or hub puller/installer for proper installation. Worn bearing causes growling that changes with steering input.",
+      "category": "Suspension & Steering",
+      "subcategory": "Wheel Bearings",
+      "partNumbers": [
+        {
+          "id": "f9a0e5c1-8207-443e-a2f4-c90515f2b406",
+          "number": "1J0598477",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "cc53a6c3-f957-49ae-b2c4-c3de9c739b8b",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "wheel bearing",
+        "front bearing",
+        "hub bearing",
+        "1J0598477",
+        "growl",
+        "wheel bearing noise"
+      ],
+      "notes": "Front wheel bearing assembly for MK4. Press-in type — proper tools required for installation. SKF or FAG are acceptable OEM-quality alternatives."
+    },
+    {
+      "id": "c12d2258-6a26-4028-be39-9ee6007eff58",
+      "name": "Rear Wheel Bearing / Hub Assembly — MK4",
+      "description": "Rear wheel bearing for MK4 Golf. Also press-in type. Worn rear bearing causes a low growl or hum that may not change with steering input (unlike front).",
+      "category": "Suspension & Steering",
+      "subcategory": "Wheel Bearings",
+      "partNumbers": [
+        {
+          "id": "398526d2-9cf2-4f2d-b38c-f06cc53f3a58",
+          "number": "1J0598477A",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "a3447d2a-ba2e-419f-a036-c422681047f6",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Rear",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "wheel bearing",
+        "rear bearing",
+        "hub bearing",
+        "1J0598477A",
+        "rear growl"
+      ],
+      "notes": "Rear wheel bearing for MK4. Press-in type. Confirm by VIN — rear bearing is similar to front but verify fitment."
+    },
+    {
+      "id": "dd899365-432a-4ebc-a0c1-343d9b785ab1",
+      "name": "Front Strut Top Mount — MK4",
+      "description": "Front strut top mount bearing plate for MK4 Golf. Worn mounts cause clunking over bumps, steering noise, and imprecise handling. Replace in pairs.",
+      "category": "Suspension & Steering",
+      "subcategory": "Strut Mounts",
+      "partNumbers": [
+        {
+          "id": "4db8bd46-fd1d-40be-b9a1-053a91d73a38",
+          "number": "1J0412331B",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        },
+        {
+          "id": "cf0e0c63-cd1d-4b68-a0f5-57e7aee849fb",
+          "number": "1J0412249",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "b31cf134-6549-4607-83e7-c27bf803fbf7",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "strut top mount",
+        "strut mount",
+        "top mount",
+        "1J0412331",
+        "suspension noise",
+        "clunk"
+      ],
+      "notes": "MK4 front strut top mount. Confirm revision by VIN. Replace the bearing (1J0412249) at the same time."
+    },
+    {
+      "id": "6d8d4ce5-5de4-4f71-8f9f-af314e927109",
+      "name": "Front Sway Bar Frame Bushings — MK4",
+      "description": "Front anti-roll bar (sway bar) frame bushings for MK4. Worn bushings cause clunking, especially when cornering or going over bumps. Cheap and easy to replace.",
+      "category": "Suspension & Steering",
+      "subcategory": "Sway Bar Bushings",
+      "partNumbers": [
+        {
+          "id": "cc363701-fdb4-4a6d-93a8-5ba813ea0254",
+          "number": "1J0411313E",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Front sway bar frame/chassis bushings for MK4 — the large round bushings that hold the bar to the subframe. Pair of 2. Polyurethane aftermarket available from Powerflex, SuperPro.",
+          "verified": true,
+          "verifiedSource": "Community reference, MK4Data.swift audit"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "f74851e9-ed7a-487a-95a4-c689a78bbe22",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "sway bar bushing",
+        "anti-roll bar bushing",
+        "frame bushing",
+        "1J0411313",
+        "clunk cornering"
+      ],
+      "notes": "Front sway bar frame/chassis bushings for MK4 — the large round bushings that hold the bar to the subframe. Pair of 2. Polyurethane aftermarket available from Powerflex, SuperPro."
+    },
+    {
+      "id": "649b421c-70d8-4c39-be43-6388aa51e7fb",
+      "name": "Front Brake Pads — MK7/MK7.5 GTI (312mm stock)",
+      "description": "Front brake pads for MK7/MK7.5 GTI with standard 312mm front rotors. OEM-spec pads are quiet and suitable for street use. Performance alternatives: Hawk HPS 5.0, EBC Redstuff, Pagid RS 29. Note: GTI and Golf R may use different caliper specs — confirm by VIN.",
+      "category": "Brakes",
+      "subcategory": "Brake Pads",
+      "partNumbers": [
+        {
+          "id": "799486ac-54c0-457f-86e4-630fe63da243",
+          "number": "5Q0698151K",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "84c802c2-7e13-4be6-9e7f-6a52525c9813",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "312mm stock brakes — confirm by VIN",
+          "notes": ""
+        },
+        {
+          "id": "71ee9929-e6d7-4f1f-8a74-798c40dfc1d9",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "312mm stock brakes — confirm by VIN",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "brake pads",
+        "front pads",
+        "MK7 brake pads",
+        "312mm pads",
+        "5Q0698151",
+        "GTI brakes"
+      ],
+      "notes": "Confirmed front brake pad set for MK7/MK7.5 GTI (2016, 2018, 2020 GTI per parts.vw.com). Cross-reference: 8V0698151C. Always confirm by VIN — caliper variant affects pad fitment. Previous H suffix is not confirmed."
+    },
+    {
+      "id": "b98228bd-2dcb-4983-a1e3-fa8772a54dfc",
+      "name": "Front Brake Rotors — MK7/MK7.5 GTI (312mm)",
+      "description": "Front brake rotors for MK7/MK7.5 GTI with 312mm front brakes. Replace in pairs. Minimum thickness spec must be followed — do not machine if at or below minimum. Performance slotted/drilled options available from Brembo, EBC, Zimmermann.",
+      "category": "Brakes",
+      "subcategory": "Brake Rotors",
+      "partNumbers": [
+        {
+          "id": "214f4f6a-03dc-4870-95f1-94c6ed3091ef",
+          "number": "5Q0615301F",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "20147660-5cf1-47d0-aaa6-550698b82d2d",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "312mm — confirm by VIN",
+          "notes": ""
+        },
+        {
+          "id": "69a6d7b3-a891-4a8a-aed4-0bba265b3d42",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front",
+          "variant": "312mm — confirm by VIN",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "brake rotors",
+        "front rotors",
+        "5Q0615301",
+        "312mm rotors",
+        "MK7 rotors",
+        "disc brake"
+      ],
+      "notes": "MK7/MK7.5 GTI 312mm front rotor. Confirmed parts.vw.com listing. Fits GTI 2006-2014 per parts.vw.com cross-reference — verify by VIN for your year."
+    },
+    {
+      "id": "d25af50e-e72a-43ef-a67e-49d0ad96b85c",
+      "name": "Rear Brake Pads — MK7/MK7.5 (Electronic Parking Brake)",
+      "description": "Rear brake pads for MK7/MK7.5 with electronic parking brake (EPB) rear calipers. CRITICAL: EPB caliper piston must be retracted using VCDS or OBDeleven before compressing — a C-clamp WILL damage the EPB motor. Never compress EPB piston manually.",
+      "category": "Brakes",
+      "subcategory": "Brake Pads",
+      "partNumbers": [
+        {
+          "id": "42c7644c-ba5f-49be-a78e-247fb072cdab",
+          "number": "1K0698451K",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "e23176fe-ce59-4177-9842-99a52527013f",
+          "platformName": "MK7",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Rear",
+          "variant": "EPB equipped — verify by VIN",
+          "notes": ""
+        },
+        {
+          "id": "5c47e43a-9c7e-434d-b3cf-602de149c9e3",
+          "platformName": "MK7.5",
+          "modelName": "",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Rear",
+          "variant": "EPB equipped — verify by VIN",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "rear brake pads",
+        "EPB pads",
+        "electronic parking brake",
+        "MK7 rear pads",
+        "5Q0698451",
+        "rear pads"
+      ],
+      "notes": "Confirmed rear brake pad set for MK7/MK7.5 GTI. Confirmed parts.vw.com for 2017 and 2018 GTI. The 1K prefix is correct — MK7 rear brake system was carried over from PQ35 MK5/MK6 chassis. VCDS or OBDeleven required to retract EPB piston — never use a C-clamp on EPB caliper."
+    },
+    {
+      "id": "d77a3cb3-8ee3-402a-82af-1dba83aa40c0",
+      "name": "Front Brake Caliper Slide Pin Kit — MK4/MK5/MK6",
+      "description": "Brake caliper slide pin guide and hardware kit for MK4, MK5, and MK6 Golf family. Stuck slide pins cause uneven pad wear and brake drag. Clean and lubricate at every pad replacement.",
+      "category": "Brakes",
+      "subcategory": "Caliper Hardware",
+      "partNumbers": [
+        {
+          "id": "32327cc2-c954-4f35-9b90-8c9ccb7a76ac",
+          "number": "1J0698477",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Caliper slide pin guide kit for MK4 Golf. Confirm fitment for MK5/MK6 by VIN — similar part may apply.",
+          "verified": true,
+          "verifiedSource": "MK4Data.swift audit, community reference"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "857f071d-46be-4227-aee7-f4ac8c69d612",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "d0fdd7ce-7edd-4004-abc5-766ce892900a",
+          "platformName": "MK5",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Confirm by VIN"
+        },
+        {
+          "id": "d9a85bd3-87d8-42fe-bed3-a8db3a035a6a",
+          "platformName": "MK6",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": "Confirm by VIN"
+        }
+      ],
+      "searchTerms": [
+        "caliper slide pins",
+        "brake guide pins",
+        "caliper hardware",
+        "1J0698477",
+        "brake drag",
+        "uneven wear"
+      ],
+      "notes": "Caliper slide pin guide kit for MK4 Golf. Confirm fitment for MK5/MK6 by VIN — similar part may apply."
+    },
+    {
+      "id": "838fedeb-1b55-486c-9132-3aa5992a0357",
+      "name": "Front Brake Wheel Speed Sensor (ABS) — MK4",
+      "description": "Front wheel speed sensor for MK4 Golf ABS system. Failure causes ABS warning light and loss of ABS function. VCDS identifies which corner has failed — always scan before ordering.",
+      "category": "Electrical",
+      "subcategory": "ABS Sensors",
+      "partNumbers": [
+        {
+          "id": "9c4a3e1c-a438-48bf-a3ad-0a7f9521aab6",
+          "number": "1J0927803",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "b5b8013a-5434-4c80-9eef-822d4dae9bd0",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front — scan to confirm which corner",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "ABS sensor",
+        "wheel speed sensor",
+        "1J0927803",
+        "ABS light",
+        "speed sensor"
+      ],
+      "notes": "Front wheel speed sensor (either side) for MK4. Confirm side and revision by VIN. Always scan VCDS to identify which corner before ordering."
+    },
+    {
+      "id": "37f016fa-056c-418c-86bd-89327c4818e5",
+      "name": "Rear Brake Wheel Speed Sensor (ABS) — MK4",
+      "description": "Rear wheel speed sensor for MK4 Golf ABS system. Scan with VCDS first to confirm which rear corner has failed.",
+      "category": "Electrical",
+      "subcategory": "ABS Sensors",
+      "partNumbers": [
+        {
+          "id": "e9943406-f190-4bab-820d-95893c0db468",
+          "number": "1J0927807B",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Rear wheel speed sensor for MK4. Confirm by VIN and scan VCDS first.",
+          "verified": true,
+          "verifiedSource": "MK4Data.swift audit"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "6ec76cee-e0e3-4966-af8a-456ac9e64ace",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Rear — scan to confirm which corner",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "ABS sensor",
+        "wheel speed sensor",
+        "1J0927807",
+        "ABS light",
+        "rear ABS"
+      ],
+      "notes": "Rear wheel speed sensor for MK4. Confirm by VIN and scan VCDS first."
+    },
+    {
+      "id": "e08f0bda-f49c-40ba-a2bb-388904276179",
+      "name": "Alternator — MK4 1.8T/2.0 (4-cylinder)",
+      "description": "Alternator for MK4 1.8T and 2.0 4-cylinder engines. Failure symptoms include battery not charging, dim lights, and electrical faults. Test with VCDS before replacing — voltage should be 13.8-14.4V at idle with accessories on.",
+      "category": "Electrical",
+      "subcategory": "Alternator",
+      "partNumbers": [
+        {
+          "id": "07683870-dcfe-46c7-948c-eca61656853a",
+          "number": "06B903016",
+          "manufacturer": "OEM Bosch 90A",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "860bc4cb-8d61-4fe9-8e01-38880f11b05e",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "1.8T and 2.0 4-cylinder",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "alternator",
+        "charging",
+        "generator",
+        "06B903016",
+        "battery not charging"
+      ],
+      "notes": "90A alternator for MK4 4-cylinder (1.8T and 2.0). Confirm by VIN — 90A is standard for most 4-cylinder applications. Remanufactured units are common and acceptable."
+    },
+    {
+      "id": "c15438b2-bf88-4b58-a750-ec991101b7ae",
+      "name": "Front Window Regulator — MK4 (Left/Driver's)",
+      "description": "Front driver's side window regulator for MK4 Golf. Plastic clips in the regulator mechanism are a known failure point — the window drops suddenly. Aftermarket units with metal clips are available and preferable.",
+      "category": "Body & Exterior",
+      "subcategory": "Window Regulators",
+      "partNumbers": [
+        {
+          "id": "b3caf15d-4df7-47d2-80f3-32054b23e149",
+          "number": "1J4837461B",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Front left/driver's window regulator for MK4 Golf. OEM uses plastic clips that fail — aftermarket metal-clip replacements from ECS or others are strongly recommended.",
+          "verified": true,
+          "verifiedSource": "MK4Data.swift audit, community reference"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "913d801f-cb0e-4ac0-9a14-020bf5fa0c6f",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Left / Driver",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "window regulator",
+        "window motor",
+        "driver window",
+        "1J4837461",
+        "window falls",
+        "window repair"
+      ],
+      "notes": "Front left/driver's window regulator for MK4 Golf. OEM uses plastic clips that fail — aftermarket metal-clip replacements from ECS or others are strongly recommended."
+    },
+    {
+      "id": "e357465b-aabe-4d5d-8265-b25457b9db48",
+      "name": "Front Window Regulator — MK4 (Right/Passenger's)",
+      "description": "Front passenger's side window regulator for MK4 Golf. Same plastic clip failure mode as driver's side — consider aftermarket metal-clip unit.",
+      "category": "Body & Exterior",
+      "subcategory": "Window Regulators",
+      "partNumbers": [
+        {
+          "id": "eada7ff4-df88-4afa-88ba-2ee2fa1f48dd",
+          "number": "1J4837462B",
+          "manufacturer": "OEM Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Front right/passenger's window regulator for MK4. Aftermarket metal-clip replacements recommended over OEM plastic.",
+          "verified": true,
+          "verifiedSource": "MK4Data.swift audit"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "51bbde1b-3938-4178-a412-3220fdcba8ca",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "Front Right / Passenger",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "window regulator",
+        "window motor",
+        "passenger window",
+        "1J4837462",
+        "window repair"
+      ],
+      "notes": "Front right/passenger's window regulator for MK4. Aftermarket metal-clip replacements recommended over OEM plastic."
+    },
+    {
+      "id": "0b079fb6-9c29-45c3-85c5-e8fd57bcd448",
+      "name": "Downpipe Gasket — MK7/MK7.5 GTI, Golf R",
+      "description": "Downpipe to exhaust manifold gasket for MK7/MK7.5. Exhaust leaks from this joint cause ticking or raspy exhaust sounds and potential fumes in the cabin. Replace any time the downpipe is removed.",
+      "category": "Exhaust",
+      "subcategory": "Exhaust Gaskets",
+      "partNumbers": [
+        {
+          "id": "3a1f0899-9e70-464a-aadc-c2e5d3585470",
+          "number": "06K253039E",
+          "manufacturer": "Genuine VW",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "Turbo/downpipe outlet gasket for MK7/MK7.5 GTI and Golf R Gen3. Replace any time downpipe is removed. Confirm by VIN.",
+          "verified": false,
+          "verifiedSource": "Community reference — verify by VIN at ECS Tuning"
+        }
+      ],
+      "fitments": [
+        {
+          "id": "7bfa19ef-ea72-41e2-80ef-4b2129c12321",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "0edd771d-df2c-4016-ac5d-21f317b412e0",
+          "platformName": "MK7",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "c858e7a6-9235-4daf-a73d-2cb945801aaf",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        },
+        {
+          "id": "2f974389-badd-4b7f-acc8-e39eaec85349",
+          "platformName": "MK7.5",
+          "modelName": "Golf R",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "downpipe gasket",
+        "exhaust gasket",
+        "turbo gasket",
+        "06K253039",
+        "exhaust leak"
+      ],
+      "notes": "Turbo/downpipe outlet gasket for MK7/MK7.5 GTI and Golf R Gen3. Replace any time downpipe is removed. Confirm by VIN."
+    },
+    {
+      "id": "ff69b4e9-e41b-47a0-834e-eed4e550e819",
+      "name": "Clutch Kit — MK4 1.8T Stock/Stage 1",
+      "description": "OEM-replacement clutch kit for MK4 1.8T. Dual mass flywheel (DMF) is stock — DMF replacement is expensive but necessary if the flywheel has failed. For Stage 1 tune, OEM-spec clutch is adequate. Stage 2+ requires aftermarket upgrade.",
+      "category": "Transmission",
+      "subcategory": "Clutch & Flywheel",
+      "partNumbers": [
+        {
+          "id": "53153e95-a4a4-4344-a4ef-74bb93588fd5",
+          "number": "LuK 02M141015S",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "5ae84c97-3c97-44cc-a6a4-92b11b627ae4",
+          "platformName": "MK4",
+          "modelName": "Golf",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "1.8T manual transmission",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "clutch",
+        "clutch kit",
+        "clutch replacement",
+        "MK4 clutch",
+        "flywheel",
+        "slipping clutch"
+      ],
+      "notes": "LuK OEM-equivalent clutch kit for MK4 1.8T. Includes disc, pressure plate, and throw-out bearing. Dual mass flywheel (DMF) sold separately if needed."
+    },
+    {
+      "id": "58635343-0e58-415b-8d0c-f2f4c10c5857",
+      "name": "Clutch Kit — MK7/MK7.5 GTI (Manual)",
+      "description": "OEM-replacement clutch kit for MK7/MK7.5 GTI with manual transmission. Stock clutch handles Stage 1 tune comfortably. Upgrade (Southbend Stage 2 Endurance or Sachs Performance) before Stage 2+ tune.",
+      "category": "Transmission",
+      "subcategory": "Clutch & Flywheel",
+      "partNumbers": [
+        {
+          "id": "c4cf969d-2a67-4195-bb41-8aafda7826f7",
+          "number": "LuK 02K141015S",
+          "manufacturer": "",
+          "supersedes": [],
+          "supersededBy": "",
+          "notes": "",
+          "verified": false,
+          "verifiedSource": ""
+        }
+      ],
+      "fitments": [
+        {
+          "id": "9df8f5c7-8793-4e82-8acd-86f2424bbce6",
+          "platformName": "MK7",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "6-speed manual only",
+          "notes": ""
+        },
+        {
+          "id": "17b7786d-c06c-4e44-9736-74c4649711af",
+          "platformName": "MK7.5",
+          "modelName": "GTI",
+          "yearStart": null,
+          "yearEnd": null,
+          "position": "",
+          "variant": "6-speed manual only",
+          "notes": ""
+        }
+      ],
+      "searchTerms": [
+        "clutch",
+        "clutch kit",
+        "GTI clutch",
+        "manual clutch",
+        "slipping clutch",
+        "clutch replacement"
+      ],
+      "notes": "OEM-equivalent LuK clutch kit for MK7 GTI manual. Confirm part number by VIN — MK7 and MK7.5 may use different revision. Flywheel bolts are one-time use (torque to 60Nm + 90°)."
+    }
+  ]
+}
